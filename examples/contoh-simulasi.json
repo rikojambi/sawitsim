@@ -1,0 +1,4332 @@
+{
+  "format": "palm-estate-simulator",
+  "version": 1,
+  "exportedAt": "2026-11-28T10:37:34.678Z",
+  "game": {
+    "version": 1,
+    "id": "game_mx0a0o4b_8vnn37",
+    "createdAt": "2026-11-28T10:37:34.618Z",
+    "updatedAt": "2026-11-28T10:37:34.677Z",
+    "profile": {
+      "name": "Contoh Kebun 0,5 ha",
+      "owner": "Pengguna Contoh",
+      "location": "Sumatera",
+      "province": "Jambi",
+      "regency": "Muaro Jambi",
+      "district": "Muaratabo",
+      "village": "Desa Contoh",
+      "climateRegionId": "jambi",
+      "startYear": 2026,
+      "initialCapital": 500000000,
+      "landStatus": "Hak Milik (SHM)",
+      "areaHa": 0.5,
+      "soilTypeId": "podsolik",
+      "varietyId": "ppks540",
+      "spacingM": 9,
+      "roadPct": 6,
+      "drainPct": 3,
+      "buildingPct": 1,
+      "conservationPct": 3,
+      "financing": "modal-pribadi"
+    },
+    "blocks": [
+      {
+        "id": "block_1",
+        "number": 1,
+        "areaHa": 0.5,
+        "soilTypeId": "podsolik",
+        "varietyId": "ppks540",
+        "cellCount": 62,
+        "drainageQuality": 0.78,
+        "conservation": false,
+        "health": 1
+      }
+    ],
+    "palms": [
+      {
+        "id": "P00001",
+        "blockId": "block_1",
+        "cell": 1,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.094899138898564,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00002",
+        "blockId": "block_1",
+        "cell": 2,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.63191858579269,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00003",
+        "blockId": "block_1",
+        "cell": 3,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "mati",
+        "healthScore": 0,
+        "heightM": 1.47,
+        "stage": "tbm",
+        "cumulativeKg": 0,
+        "lastHarvestMonth": null,
+        "stress": 0
+      },
+      {
+        "id": "P00004",
+        "blockId": "block_1",
+        "cell": 4,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "mati",
+        "healthScore": 0,
+        "heightM": 1.9,
+        "stage": "tbm",
+        "cumulativeKg": 0,
+        "lastHarvestMonth": null,
+        "stress": 0
+      },
+      {
+        "id": "P00005",
+        "blockId": "block_1",
+        "cell": 5,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.977085653969574,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00006",
+        "blockId": "block_1",
+        "cell": 6,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "mati",
+        "healthScore": 0,
+        "heightM": 2.57,
+        "stage": "tm_awal",
+        "cumulativeKg": 11.395515626417051,
+        "lastHarvestMonth": 41,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00007",
+        "blockId": "block_1",
+        "cell": 7,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.42130454096125,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00008",
+        "blockId": "block_1",
+        "cell": 8,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.768488646331406,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00009",
+        "blockId": "block_1",
+        "cell": 9,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.487992077100515,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00010",
+        "blockId": "block_1",
+        "cell": 10,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.260067724980374,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00011",
+        "blockId": "block_1",
+        "cell": 11,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.408789168793405,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00012",
+        "blockId": "block_1",
+        "cell": 12,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.653124054970846,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00013",
+        "blockId": "block_1",
+        "cell": 13,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.703211018541463,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00014",
+        "blockId": "block_1",
+        "cell": 14,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.597316954935588,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00015",
+        "blockId": "block_1",
+        "cell": 15,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.36866609020817,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00016",
+        "blockId": "block_1",
+        "cell": 16,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.829612200726892,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00017",
+        "blockId": "block_1",
+        "cell": 17,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.829709619377313,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00018",
+        "blockId": "block_1",
+        "cell": 18,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 15.306425845973067,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00019",
+        "blockId": "block_1",
+        "cell": 19,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.388819068324054,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00020",
+        "blockId": "block_1",
+        "cell": 20,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.575381925677362,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00021",
+        "blockId": "block_1",
+        "cell": 21,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.961954656387253,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00022",
+        "blockId": "block_1",
+        "cell": 22,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.245159559575523,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00023",
+        "blockId": "block_1",
+        "cell": 23,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.515533705088087,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00024",
+        "blockId": "block_1",
+        "cell": 24,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.919316334110817,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00025",
+        "blockId": "block_1",
+        "cell": 25,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.303395492999428,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00026",
+        "blockId": "block_1",
+        "cell": 26,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.147220805752504,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00027",
+        "blockId": "block_1",
+        "cell": 27,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "mati",
+        "healthScore": 0,
+        "heightM": 1.9,
+        "stage": "tbm",
+        "cumulativeKg": 0,
+        "lastHarvestMonth": null,
+        "stress": 0
+      },
+      {
+        "id": "P00028",
+        "blockId": "block_1",
+        "cell": 28,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.491829780809704,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00029",
+        "blockId": "block_1",
+        "cell": 29,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.97434458191252,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00030",
+        "blockId": "block_1",
+        "cell": 30,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.303155301950927,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00031",
+        "blockId": "block_1",
+        "cell": 31,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.164227088820844,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00032",
+        "blockId": "block_1",
+        "cell": 32,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.099290987743045,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00033",
+        "blockId": "block_1",
+        "cell": 33,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.725665846070365,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00034",
+        "blockId": "block_1",
+        "cell": 34,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.597624729711622,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00035",
+        "blockId": "block_1",
+        "cell": 35,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.948799788193273,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00036",
+        "blockId": "block_1",
+        "cell": 36,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "mati",
+        "healthScore": 0,
+        "heightM": 0.15,
+        "stage": "bibit",
+        "cumulativeKg": 0,
+        "lastHarvestMonth": null,
+        "stress": 0
+      },
+      {
+        "id": "P00037",
+        "blockId": "block_1",
+        "cell": 37,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.41263721215809,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00038",
+        "blockId": "block_1",
+        "cell": 38,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.856516762314262,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00039",
+        "blockId": "block_1",
+        "cell": 39,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.702372331535884,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00040",
+        "blockId": "block_1",
+        "cell": 40,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.498737719412778,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00041",
+        "blockId": "block_1",
+        "cell": 41,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.837453642298657,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00042",
+        "blockId": "block_1",
+        "cell": 42,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.651159905582347,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00043",
+        "blockId": "block_1",
+        "cell": 43,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.432797907635244,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00044",
+        "blockId": "block_1",
+        "cell": 44,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.510908847968658,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00045",
+        "blockId": "block_1",
+        "cell": 45,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.009762799318228,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00046",
+        "blockId": "block_1",
+        "cell": 46,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.040499292298064,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00047",
+        "blockId": "block_1",
+        "cell": 47,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.880438503832725,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00048",
+        "blockId": "block_1",
+        "cell": 48,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.594232814733829,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00049",
+        "blockId": "block_1",
+        "cell": 49,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.738637664962322,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00050",
+        "blockId": "block_1",
+        "cell": 50,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.388115994727652,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00051",
+        "blockId": "block_1",
+        "cell": 51,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.501819162818423,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00052",
+        "blockId": "block_1",
+        "cell": 52,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 12.918365516266526,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00053",
+        "blockId": "block_1",
+        "cell": 53,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.199772386034441,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00054",
+        "blockId": "block_1",
+        "cell": 54,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.297112460500667,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00055",
+        "blockId": "block_1",
+        "cell": 55,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.725604280629275,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00056",
+        "blockId": "block_1",
+        "cell": 56,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 14.551881633936302,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00057",
+        "blockId": "block_1",
+        "cell": 57,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "mati",
+        "healthScore": 0,
+        "heightM": 0.16,
+        "stage": "tbm",
+        "cumulativeKg": 0,
+        "lastHarvestMonth": null,
+        "stress": 0
+      },
+      {
+        "id": "P00058",
+        "blockId": "block_1",
+        "cell": 58,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.735276933341027,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00059",
+        "blockId": "block_1",
+        "cell": 59,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.971854269681323,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00060",
+        "blockId": "block_1",
+        "cell": 60,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.948256609631986,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00061",
+        "blockId": "block_1",
+        "cell": 61,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.933717040020415,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      },
+      {
+        "id": "P00062",
+        "blockId": "block_1",
+        "cell": 62,
+        "varietyId": "ppks540",
+        "soilTypeId": "podsolik",
+        "plantedOn": "2026-07-04",
+        "cycleId": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "health": "sehat",
+        "healthScore": 0.9476398484626157,
+        "heightM": 2.61,
+        "stage": "tm_awal",
+        "cumulativeKg": 13.872033658741763,
+        "lastHarvestMonth": 42,
+        "stress": 0.07419999999999999
+      }
+    ],
+    "cycles": [
+      {
+        "id": "cycle_mx0a0o54_j3955x",
+        "generation": 1,
+        "startedOn": "2026-07-04",
+        "endedOn": null,
+        "varietyIds": [
+          "ppks540"
+        ],
+        "plantedPalms": 62,
+        "reason": "Penanaman awal"
+      }
+    ],
+    "nursery": null,
+    "date": "2029-07-01",
+    "dayIndex": 1277,
+    "monthIndex": 42,
+    "rngSeed": 20261128,
+    "phase": "planted",
+    "ledger": [
+      {
+        "id": "tx_mx0a0o53_nsvsec",
+        "date": "2026-01-01",
+        "monthIndex": 0,
+        "category": "investasi",
+        "account": "Persiapan lahan",
+        "amount": 9250000,
+        "description": "Survei, analisis tanah, lubang tanam, tanaman penutup, jalan dan parit"
+      },
+      {
+        "id": "tx_mx0a0o53_6kw4te",
+        "date": "2026-01-01",
+        "monthIndex": 0,
+        "category": "investasi",
+        "account": "Pembibitan",
+        "amount": 1054350,
+        "description": "Penerimaan 66 kecambah varietas DxP PPKS 540"
+      },
+      {
+        "id": "tx_mx0a0o54_oj03xv",
+        "date": "2026-01-29",
+        "monthIndex": 0,
+        "category": "investasi",
+        "account": "Pembibitan",
+        "amount": 17160,
+        "description": "Penyiraman pembibitan"
+      },
+      {
+        "id": "tx_mx0a0o54_y0aods",
+        "date": "2026-02-19",
+        "monthIndex": 1,
+        "category": "investasi",
+        "account": "Pembibitan",
+        "amount": 27720,
+        "description": "Pemupukan pre-nursery"
+      },
+      {
+        "id": "tx_mx0a0o54_7bopbk",
+        "date": "2026-04-20",
+        "monthIndex": 3,
+        "category": "investasi",
+        "account": "Pembibitan",
+        "amount": 25080,
+        "description": "Pemindahan bibit ke main nursery"
+      },
+      {
+        "id": "tx_mx0a0o54_co9g21",
+        "date": "2026-06-04",
+        "monthIndex": 5,
+        "category": "investasi",
+        "account": "Pembibitan",
+        "amount": 35640,
+        "description": "Perawatan dan pemupukan main nursery"
+      },
+      {
+        "id": "tx_mx0a0o54_78v3l2",
+        "date": "2026-07-04",
+        "monthIndex": 6,
+        "category": "investasi",
+        "account": "Pembelian bibit",
+        "amount": 37000,
+        "description": "Pembelian 2 bibit siap tanam (asumsi simulasi)"
+      },
+      {
+        "id": "tx_mx0a0o55_0gyucf",
+        "date": "2026-07-04",
+        "monthIndex": 6,
+        "category": "investasi",
+        "account": "Penanaman",
+        "amount": 750000,
+        "description": "Tenaga kerja dan transportasi penanaman"
+      },
+      {
+        "id": "tx_mx0a0o57_53vfp5",
+        "date": "2026-08-01",
+        "monthIndex": 7,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 371385,
+        "description": "Urea 180 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o57_p3yk37",
+        "date": "2026-08-01",
+        "monthIndex": 7,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 244425,
+        "description": "SP-36 100 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o57_tjcoyp",
+        "date": "2026-08-01",
+        "monthIndex": 7,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 479025,
+        "description": "KCl 110 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o57_h0i3d9",
+        "date": "2026-08-01",
+        "monthIndex": 7,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 48608,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5a_3yozor",
+        "date": "2026-09-01",
+        "monthIndex": 8,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 48767,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5b_8lqlf9",
+        "date": "2026-10-01",
+        "monthIndex": 9,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 48925,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5c_hctuc3",
+        "date": "2026-11-01",
+        "monthIndex": 10,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 371385,
+        "description": "Urea 180 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5c_m0pzvs",
+        "date": "2026-11-01",
+        "monthIndex": 10,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 244425,
+        "description": "SP-36 100 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5c_8qrghr",
+        "date": "2026-11-01",
+        "monthIndex": 10,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 479025,
+        "description": "KCl 110 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5c_oh5jsu",
+        "date": "2026-11-01",
+        "monthIndex": 10,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 49083,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5d_w9wkf9",
+        "date": "2026-12-01",
+        "monthIndex": 11,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 49242,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5e_w3ttp9",
+        "date": "2027-01-01",
+        "monthIndex": 12,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 49400,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5f_jbgq3g",
+        "date": "2027-02-01",
+        "monthIndex": 13,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 371385,
+        "description": "Urea 180 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5f_cc4v8q",
+        "date": "2027-02-01",
+        "monthIndex": 13,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 244425,
+        "description": "SP-36 100 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5f_d3ym87",
+        "date": "2027-02-01",
+        "monthIndex": 13,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 479025,
+        "description": "KCl 110 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5f_5ag9ia",
+        "date": "2027-02-01",
+        "monthIndex": 13,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 49558,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5f_pnlgqi",
+        "date": "2027-03-01",
+        "monthIndex": 14,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 49717,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5f_t88ay3",
+        "date": "2027-04-01",
+        "monthIndex": 15,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 49875,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5g_ewgdkb",
+        "date": "2027-05-01",
+        "monthIndex": 16,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 371385,
+        "description": "Urea 180 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5g_rlcnm1",
+        "date": "2027-05-01",
+        "monthIndex": 16,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 244425,
+        "description": "SP-36 100 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5g_v8sqps",
+        "date": "2027-05-01",
+        "monthIndex": 16,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 479025,
+        "description": "KCl 110 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5g_pza0tr",
+        "date": "2027-05-01",
+        "monthIndex": 16,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 50033,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5g_fs9x3i",
+        "date": "2027-06-01",
+        "monthIndex": 17,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 50192,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5h_gbpt22",
+        "date": "2027-07-01",
+        "monthIndex": 18,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 50350,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5h_0ml4cc",
+        "date": "2027-08-01",
+        "monthIndex": 19,
+        "category": "operasional",
+        "account": "Pengendalian OPT",
+        "amount": 279525,
+        "description": "Pengendalian Tikus pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5h_y6kakt",
+        "date": "2027-08-01",
+        "monthIndex": 19,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 371385,
+        "description": "Urea 180 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5h_qxj1gd",
+        "date": "2027-08-01",
+        "monthIndex": 19,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 244425,
+        "description": "SP-36 100 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5h_48o151",
+        "date": "2027-08-01",
+        "monthIndex": 19,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 479025,
+        "description": "KCl 110 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5h_7g87k4",
+        "date": "2027-08-01",
+        "monthIndex": 19,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 50508,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5i_z4vhm4",
+        "date": "2027-09-01",
+        "monthIndex": 20,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 50667,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5i_hw5wbx",
+        "date": "2027-10-01",
+        "monthIndex": 21,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 50825,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5i_i9c6ut",
+        "date": "2027-11-01",
+        "monthIndex": 22,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 371385,
+        "description": "Urea 180 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5i_f90jsd",
+        "date": "2027-11-01",
+        "monthIndex": 22,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 244425,
+        "description": "SP-36 100 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5i_n1yhyh",
+        "date": "2027-11-01",
+        "monthIndex": 22,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 479025,
+        "description": "KCl 110 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5i_wa30tr",
+        "date": "2027-11-01",
+        "monthIndex": 22,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 50983,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5j_itcc1o",
+        "date": "2027-12-01",
+        "monthIndex": 23,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 51142,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5j_lkagpy",
+        "date": "2028-01-01",
+        "monthIndex": 24,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 51300,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5j_046yol",
+        "date": "2028-02-01",
+        "monthIndex": 25,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 371385,
+        "description": "Urea 180 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5j_hroge5",
+        "date": "2028-02-01",
+        "monthIndex": 25,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 244425,
+        "description": "SP-36 100 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5j_my66q2",
+        "date": "2028-02-01",
+        "monthIndex": 25,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 479025,
+        "description": "KCl 110 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5j_gfamo5",
+        "date": "2028-02-01",
+        "monthIndex": 25,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 51458,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5k_u7w159",
+        "date": "2028-03-01",
+        "monthIndex": 26,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 51617,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5k_yymv1x",
+        "date": "2028-04-01",
+        "monthIndex": 27,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 51775,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5k_c468xp",
+        "date": "2028-05-01",
+        "monthIndex": 28,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 371385,
+        "description": "Urea 180 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5k_29z0cn",
+        "date": "2028-05-01",
+        "monthIndex": 28,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 244425,
+        "description": "SP-36 100 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5k_i9iseg",
+        "date": "2028-05-01",
+        "monthIndex": 28,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 479025,
+        "description": "KCl 110 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5k_6oo4id",
+        "date": "2028-05-01",
+        "monthIndex": 28,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 51933,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5l_795a5m",
+        "date": "2028-06-01",
+        "monthIndex": 29,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 52092,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5l_bz5i5j",
+        "date": "2028-07-01",
+        "monthIndex": 30,
+        "category": "operasional",
+        "account": "Pengendalian OPT",
+        "amount": 250210,
+        "description": "Pengendalian Ulat pemakan daun pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5l_8qhm8e",
+        "date": "2028-07-01",
+        "monthIndex": 30,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 52250,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5l_a6ctjg",
+        "date": "2028-08-01",
+        "monthIndex": 31,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 371385,
+        "description": "Urea 180 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5l_oxd667",
+        "date": "2028-08-01",
+        "monthIndex": 31,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 244425,
+        "description": "SP-36 100 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5l_0jz5vq",
+        "date": "2028-08-01",
+        "monthIndex": 31,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 479025,
+        "description": "KCl 110 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5l_dzbgyo",
+        "date": "2028-08-01",
+        "monthIndex": 31,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 52408,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5m_ha8yt9",
+        "date": "2028-09-01",
+        "monthIndex": 32,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 52567,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5m_yh7kp3",
+        "date": "2028-10-01",
+        "monthIndex": 33,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 52725,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5n_rw0b8u",
+        "date": "2028-11-01",
+        "monthIndex": 34,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 371385,
+        "description": "Urea 180 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5n_rqs3j4",
+        "date": "2028-11-01",
+        "monthIndex": 34,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 244425,
+        "description": "SP-36 100 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5n_2qzrll",
+        "date": "2028-11-01",
+        "monthIndex": 34,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 479025,
+        "description": "KCl 110 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5n_yg3vax",
+        "date": "2028-11-01",
+        "monthIndex": 34,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 52883,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5n_nl8lal",
+        "date": "2028-12-01",
+        "monthIndex": 35,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 53042,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5o_6mptfp",
+        "date": "2029-01-01",
+        "monthIndex": 36,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 53200,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5p_o4re4b",
+        "date": "2029-02-01",
+        "monthIndex": 37,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 371385,
+        "description": "Urea 180 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5p_51t47q",
+        "date": "2029-02-01",
+        "monthIndex": 37,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 244425,
+        "description": "SP-36 100 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5p_sv2rvd",
+        "date": "2029-02-01",
+        "monthIndex": 37,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 479025,
+        "description": "KCl 110 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5p_ylr1fy",
+        "date": "2029-02-01",
+        "monthIndex": 37,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 53358,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5p_do4zqs",
+        "date": "2029-02-01",
+        "monthIndex": 37,
+        "category": "operasional",
+        "account": "Panen",
+        "amount": 15550,
+        "description": "Panen Blok 1 (borongan)",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5r_r1gu9x",
+        "date": "2029-02-01",
+        "monthIndex": 37,
+        "category": "pendapatan",
+        "account": "Penjualan TBS",
+        "amount": 97185,
+        "description": "Penjualan 57 kg ke pabrik"
+      },
+      {
+        "id": "tx_mx0a0o5r_vavrm5",
+        "date": "2029-02-01",
+        "monthIndex": 37,
+        "category": "operasional",
+        "account": "Transportasi TBS",
+        "amount": 627,
+        "description": "Angkut 57 kg ke pabrik"
+      },
+      {
+        "id": "tx_mx0a0o5s_whwo1p",
+        "date": "2029-03-01",
+        "monthIndex": 38,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 53517,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5t_887x0w",
+        "date": "2029-03-01",
+        "monthIndex": 38,
+        "category": "operasional",
+        "account": "Panen",
+        "amount": 18596,
+        "description": "Panen Blok 1 (borongan)",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5u_2x52xm",
+        "date": "2029-03-01",
+        "monthIndex": 38,
+        "category": "pendapatan",
+        "account": "Penjualan TBS",
+        "amount": 148427,
+        "description": "Penjualan 89 kg ke pabrik"
+      },
+      {
+        "id": "tx_mx0a0o5u_t01m9t",
+        "date": "2029-03-01",
+        "monthIndex": 38,
+        "category": "operasional",
+        "account": "Transportasi TBS",
+        "amount": 628,
+        "description": "Angkut 89 kg ke pabrik"
+      },
+      {
+        "id": "tx_mx0a0o5u_elkbmx",
+        "date": "2029-04-01",
+        "monthIndex": 39,
+        "category": "operasional",
+        "account": "Pengendalian OPT",
+        "amount": 321491,
+        "description": "Pengendalian Busuk pangkal batang pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5u_qmnkj2",
+        "date": "2029-04-01",
+        "monthIndex": 39,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 53675,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5v_2t844d",
+        "date": "2029-04-01",
+        "monthIndex": 39,
+        "category": "operasional",
+        "account": "Panen",
+        "amount": 20159,
+        "description": "Panen Blok 1 (borongan)",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5v_c06wxo",
+        "date": "2029-04-01",
+        "monthIndex": 39,
+        "category": "pendapatan",
+        "account": "Penjualan TBS",
+        "amount": 196201,
+        "description": "Penjualan 106 kg ke pabrik"
+      },
+      {
+        "id": "tx_mx0a0o5v_6etx69",
+        "date": "2029-04-01",
+        "monthIndex": 39,
+        "category": "operasional",
+        "account": "Transportasi TBS",
+        "amount": 629,
+        "description": "Angkut 106 kg ke pabrik"
+      },
+      {
+        "id": "tx_mx0a0o5w_dscw7m",
+        "date": "2029-05-01",
+        "monthIndex": 40,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 371385,
+        "description": "Urea 180 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5w_1d87g0",
+        "date": "2029-05-01",
+        "monthIndex": 40,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 244425,
+        "description": "SP-36 100 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5w_4ub2i1",
+        "date": "2029-05-01",
+        "monthIndex": 40,
+        "category": "operasional",
+        "account": "Pupuk",
+        "amount": 479025,
+        "description": "KCl 110 kg/ha pada Blok 1",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5w_t45c4z",
+        "date": "2029-05-01",
+        "monthIndex": 40,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 53833,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5w_5k14m9",
+        "date": "2029-05-01",
+        "monthIndex": 40,
+        "category": "operasional",
+        "account": "Panen",
+        "amount": 25037,
+        "description": "Panen Blok 1 (borongan)",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5w_maatji",
+        "date": "2029-05-01",
+        "monthIndex": 40,
+        "category": "pendapatan",
+        "account": "Penjualan TBS",
+        "amount": 258590,
+        "description": "Penjualan 157 kg ke pabrik"
+      },
+      {
+        "id": "tx_mx0a0o5w_ztya6p",
+        "date": "2029-05-01",
+        "monthIndex": 40,
+        "category": "operasional",
+        "account": "Transportasi TBS",
+        "amount": 630,
+        "description": "Angkut 157 kg ke pabrik"
+      },
+      {
+        "id": "tx_mx0a0o5w_3f7dak",
+        "date": "2029-06-01",
+        "monthIndex": 41,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 53992,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5x_5q7fs7",
+        "date": "2029-06-01",
+        "monthIndex": 41,
+        "category": "operasional",
+        "account": "Panen",
+        "amount": 25482,
+        "description": "Panen Blok 1 (borongan)",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5x_wclq2k",
+        "date": "2029-06-01",
+        "monthIndex": 41,
+        "category": "pendapatan",
+        "account": "Penjualan TBS",
+        "amount": 284848,
+        "description": "Penjualan 162 kg ke pabrik"
+      },
+      {
+        "id": "tx_mx0a0o5x_csfieb",
+        "date": "2029-06-01",
+        "monthIndex": 41,
+        "category": "operasional",
+        "account": "Transportasi TBS",
+        "amount": 631,
+        "description": "Angkut 162 kg ke pabrik"
+      },
+      {
+        "id": "tx_mx0a0o5x_yvxjqa",
+        "date": "2029-07-01",
+        "monthIndex": 42,
+        "category": "operasional",
+        "account": "Pemeliharaan rutin",
+        "amount": 54150,
+        "description": "Jalan, parit, piringan dan administrasi kebun"
+      },
+      {
+        "id": "tx_mx0a0o5x_qpzhhe",
+        "date": "2029-07-01",
+        "monthIndex": 42,
+        "category": "operasional",
+        "account": "Panen",
+        "amount": 27271,
+        "description": "Panen Blok 1 (borongan)",
+        "blockId": "block_1"
+      },
+      {
+        "id": "tx_mx0a0o5x_pydyc4",
+        "date": "2029-07-01",
+        "monthIndex": 42,
+        "category": "pendapatan",
+        "account": "Penjualan TBS",
+        "amount": 348443,
+        "description": "Penjualan 180 kg ke pabrik"
+      },
+      {
+        "id": "tx_mx0a0o5x_0dpn2p",
+        "date": "2029-07-01",
+        "monthIndex": 42,
+        "category": "operasional",
+        "account": "Transportasi TBS",
+        "amount": 631,
+        "description": "Angkut 180 kg ke pabrik"
+      }
+    ],
+    "loans": [],
+    "assets": [],
+    "weather": [
+      {
+        "monthIndex": 7,
+        "date": "2026-08-01",
+        "rainfallMm": 117.5,
+        "rainyDays": 1,
+        "tempC": 26.2,
+        "humidity": 72,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 8,
+        "date": "2026-09-01",
+        "rainfallMm": 154,
+        "rainyDays": 0,
+        "tempC": 25.8,
+        "humidity": 69,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 9,
+        "date": "2026-10-01",
+        "rainfallMm": 127.6,
+        "rainyDays": 2,
+        "tempC": 28.3,
+        "humidity": 83,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 10,
+        "date": "2026-11-01",
+        "rainfallMm": 164.6,
+        "rainyDays": 3,
+        "tempC": 26.6,
+        "humidity": 84,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 11,
+        "date": "2026-12-01",
+        "rainfallMm": 222.2,
+        "rainyDays": 3,
+        "tempC": 26.7,
+        "humidity": 83,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 12,
+        "date": "2027-01-01",
+        "rainfallMm": 207,
+        "rainyDays": 2,
+        "tempC": 26.5,
+        "humidity": 78,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 13,
+        "date": "2027-02-01",
+        "rainfallMm": 186.3,
+        "rainyDays": 1,
+        "tempC": 28.7,
+        "humidity": 78,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 14,
+        "date": "2027-03-01",
+        "rainfallMm": 188.3,
+        "rainyDays": 3,
+        "tempC": 27.7,
+        "humidity": 87,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 15,
+        "date": "2027-04-01",
+        "rainfallMm": 213.7,
+        "rainyDays": 2,
+        "tempC": 26.8,
+        "humidity": 78,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 16,
+        "date": "2027-05-01",
+        "rainfallMm": 188.8,
+        "rainyDays": 3,
+        "tempC": 25.5,
+        "humidity": 78,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 17,
+        "date": "2027-06-01",
+        "rainfallMm": 162.3,
+        "rainyDays": 1,
+        "tempC": 26,
+        "humidity": 73,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 18,
+        "date": "2027-07-01",
+        "rainfallMm": 126.2,
+        "rainyDays": 2,
+        "tempC": 26.6,
+        "humidity": 75,
+        "drought": true,
+        "flood": false
+      },
+      {
+        "monthIndex": 19,
+        "date": "2027-08-01",
+        "rainfallMm": 93.9,
+        "rainyDays": 0,
+        "tempC": 27.7,
+        "humidity": 77,
+        "drought": true,
+        "flood": false
+      },
+      {
+        "monthIndex": 20,
+        "date": "2027-09-01",
+        "rainfallMm": 136.7,
+        "rainyDays": 3,
+        "tempC": 26.2,
+        "humidity": 77,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 21,
+        "date": "2027-10-01",
+        "rainfallMm": 171.1,
+        "rainyDays": 3,
+        "tempC": 27.8,
+        "humidity": 85,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 22,
+        "date": "2027-11-01",
+        "rainfallMm": 229.2,
+        "rainyDays": 2,
+        "tempC": 27.3,
+        "humidity": 86,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 23,
+        "date": "2027-12-01",
+        "rainfallMm": 262.6,
+        "rainyDays": 4,
+        "tempC": 26.6,
+        "humidity": 87,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 24,
+        "date": "2028-01-01",
+        "rainfallMm": 190.7,
+        "rainyDays": 1,
+        "tempC": 27.5,
+        "humidity": 85,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 25,
+        "date": "2028-02-01",
+        "rainfallMm": 255.9,
+        "rainyDays": 4,
+        "tempC": 26.9,
+        "humidity": 86,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 26,
+        "date": "2028-03-01",
+        "rainfallMm": 220.1,
+        "rainyDays": 2,
+        "tempC": 28.3,
+        "humidity": 87,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 27,
+        "date": "2028-04-01",
+        "rainfallMm": 220.5,
+        "rainyDays": 3,
+        "tempC": 27.5,
+        "humidity": 82,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 28,
+        "date": "2028-05-01",
+        "rainfallMm": 166.9,
+        "rainyDays": 3,
+        "tempC": 25.7,
+        "humidity": 80,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 29,
+        "date": "2028-06-01",
+        "rainfallMm": 153.3,
+        "rainyDays": 2,
+        "tempC": 27.2,
+        "humidity": 79,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 30,
+        "date": "2028-07-01",
+        "rainfallMm": 114.5,
+        "rainyDays": 1,
+        "tempC": 26.5,
+        "humidity": 70,
+        "drought": true,
+        "flood": false
+      },
+      {
+        "monthIndex": 31,
+        "date": "2028-08-01",
+        "rainfallMm": 120.2,
+        "rainyDays": 3,
+        "tempC": 26.9,
+        "humidity": 75,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 32,
+        "date": "2028-09-01",
+        "rainfallMm": 130.6,
+        "rainyDays": 1,
+        "tempC": 26.3,
+        "humidity": 70,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 33,
+        "date": "2028-10-01",
+        "rainfallMm": 190.9,
+        "rainyDays": 1,
+        "tempC": 26.5,
+        "humidity": 78,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 34,
+        "date": "2028-11-01",
+        "rainfallMm": 196.4,
+        "rainyDays": 2,
+        "tempC": 28.2,
+        "humidity": 86,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 35,
+        "date": "2028-12-01",
+        "rainfallMm": 175.6,
+        "rainyDays": 3,
+        "tempC": 27.9,
+        "humidity": 78,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 36,
+        "date": "2029-01-01",
+        "rainfallMm": 271.7,
+        "rainyDays": 3,
+        "tempC": 26.4,
+        "humidity": 87,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 37,
+        "date": "2029-02-01",
+        "rainfallMm": 215.8,
+        "rainyDays": 3,
+        "tempC": 27.2,
+        "humidity": 82,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 38,
+        "date": "2029-03-01",
+        "rainfallMm": 195,
+        "rainyDays": 1,
+        "tempC": 26.7,
+        "humidity": 86,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 39,
+        "date": "2029-04-01",
+        "rainfallMm": 153,
+        "rainyDays": 2,
+        "tempC": 27.7,
+        "humidity": 86,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 40,
+        "date": "2029-05-01",
+        "rainfallMm": 168.2,
+        "rainyDays": 2,
+        "tempC": 26.8,
+        "humidity": 82,
+        "drought": false,
+        "flood": false
+      },
+      {
+        "monthIndex": 41,
+        "date": "2029-06-01",
+        "rainfallMm": 160,
+        "rainyDays": 1,
+        "tempC": 26.5,
+        "humidity": 74,
+        "drought": true,
+        "flood": false
+      },
+      {
+        "monthIndex": 42,
+        "date": "2029-07-01",
+        "rainfallMm": 142.8,
+        "rainyDays": 1,
+        "tempC": 25.4,
+        "humidity": 73,
+        "drought": true,
+        "flood": false
+      }
+    ],
+    "harvests": [
+      {
+        "id": "harvest_mx0a0o5p_0w84th",
+        "date": "2029-02-01",
+        "monthIndex": 37,
+        "blockId": "block_1",
+        "bunches": 4,
+        "avgBunchKg": 233.07,
+        "tbsKg": 57,
+        "lossKg": 2,
+        "laborers": 1,
+        "method": "borongan",
+        "cost": 15550,
+        "ripePct": 78,
+        "rawPct": 12,
+        "overripePct": 10,
+        "looseFruitsKg": 1
+      },
+      {
+        "id": "harvest_mx0a0o5u_300h8q",
+        "date": "2029-03-01",
+        "monthIndex": 38,
+        "blockId": "block_1",
+        "bunches": 6,
+        "avgBunchKg": 143.14,
+        "tbsKg": 89,
+        "lossKg": 3,
+        "laborers": 1,
+        "method": "borongan",
+        "cost": 18596,
+        "ripePct": 78,
+        "rawPct": 12,
+        "overripePct": 10,
+        "looseFruitsKg": 1
+      },
+      {
+        "id": "harvest_mx0a0o5v_pm0h5h",
+        "date": "2029-04-01",
+        "monthIndex": 39,
+        "blockId": "block_1",
+        "bunches": 7,
+        "avgBunchKg": 119.36,
+        "tbsKg": 106,
+        "lossKg": 3,
+        "laborers": 1,
+        "method": "borongan",
+        "cost": 20159,
+        "ripePct": 78,
+        "rawPct": 12,
+        "overripePct": 10,
+        "looseFruitsKg": 1
+      },
+      {
+        "id": "harvest_mx0a0o5w_9ds7oi",
+        "date": "2029-05-01",
+        "monthIndex": 40,
+        "blockId": "block_1",
+        "bunches": 11,
+        "avgBunchKg": 83.37,
+        "tbsKg": 157,
+        "lossKg": 5,
+        "laborers": 1,
+        "method": "borongan",
+        "cost": 25037,
+        "ripePct": 78,
+        "rawPct": 12,
+        "overripePct": 10,
+        "looseFruitsKg": 2
+      },
+      {
+        "id": "harvest_mx0a0o5x_do92sw",
+        "date": "2029-06-01",
+        "monthIndex": 41,
+        "blockId": "block_1",
+        "bunches": 11,
+        "avgBunchKg": 80.9,
+        "tbsKg": 162,
+        "lossKg": 5,
+        "laborers": 1,
+        "method": "borongan",
+        "cost": 25482,
+        "ripePct": 78,
+        "rawPct": 12,
+        "overripePct": 10,
+        "looseFruitsKg": 2
+      },
+      {
+        "id": "harvest_mx0a0o5x_kj67u2",
+        "date": "2029-07-01",
+        "monthIndex": 42,
+        "blockId": "block_1",
+        "bunches": 12,
+        "avgBunchKg": 71.85,
+        "tbsKg": 180,
+        "lossKg": 6,
+        "laborers": 1,
+        "method": "borongan",
+        "cost": 27271,
+        "ripePct": 78,
+        "rawPct": 12,
+        "overripePct": 10,
+        "looseFruitsKg": 2
+      }
+    ],
+    "sales": [
+      {
+        "id": "sale_mx0a0o5r_ye3jcg",
+        "date": "2029-02-01",
+        "monthIndex": 37,
+        "buyer": "pabrik",
+        "kg": 57.109488114761206,
+        "pricePerKg": 1736,
+        "gross": 99168,
+        "transport": 627,
+        "deduction": 1983,
+        "net": 96558
+      },
+      {
+        "id": "sale_mx0a0o5u_r5r0ml",
+        "date": "2029-03-01",
+        "monthIndex": 38,
+        "buyer": "pabrik",
+        "kg": 89.16940960638193,
+        "pricePerKg": 1699,
+        "gross": 151456,
+        "transport": 628,
+        "deduction": 3029,
+        "net": 147799
+      },
+      {
+        "id": "sale_mx0a0o5v_2xn23o",
+        "date": "2029-04-01",
+        "monthIndex": 39,
+        "buyer": "pabrik",
+        "kg": 105.6195992722584,
+        "pricePerKg": 1896,
+        "gross": 200205,
+        "transport": 629,
+        "deduction": 4004,
+        "net": 195572
+      },
+      {
+        "id": "sale_mx0a0o5w_w5ic2f",
+        "date": "2029-05-01",
+        "monthIndex": 40,
+        "buyer": "pabrik",
+        "kg": 156.96451985632422,
+        "pricePerKg": 1681,
+        "gross": 263867,
+        "transport": 630,
+        "deduction": 5277,
+        "net": 257960
+      },
+      {
+        "id": "sale_mx0a0o5x_v74ve7",
+        "date": "2029-06-01",
+        "monthIndex": 41,
+        "buyer": "pabrik",
+        "kg": 161.6527299141822,
+        "pricePerKg": 1798,
+        "gross": 290662,
+        "transport": 631,
+        "deduction": 5813,
+        "net": 284218
+      },
+      {
+        "id": "sale_mx0a0o5x_p6vmtf",
+        "date": "2029-07-01",
+        "monthIndex": 42,
+        "buyer": "pabrik",
+        "kg": 180.4831171879616,
+        "pricePerKg": 1970,
+        "gross": 355554,
+        "transport": 631,
+        "deduction": 7111,
+        "net": 347812
+      }
+    ],
+    "fertilizers": [
+      {
+        "id": "fert_mx0a0o57_6msbg3",
+        "date": "2026-08-01",
+        "blockId": "block_1",
+        "type": "Urea",
+        "kgPerHa": 180,
+        "totalKg": 82.8,
+        "cost": 371385,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o57_a7vaw3",
+        "date": "2026-08-01",
+        "blockId": "block_1",
+        "type": "SP-36",
+        "kgPerHa": 100,
+        "totalKg": 46,
+        "cost": 244425,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o57_xc0plg",
+        "date": "2026-08-01",
+        "blockId": "block_1",
+        "type": "KCl",
+        "kgPerHa": 110,
+        "totalKg": 50.6,
+        "cost": 479025,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5c_c5i2zs",
+        "date": "2026-11-01",
+        "blockId": "block_1",
+        "type": "Urea",
+        "kgPerHa": 180,
+        "totalKg": 82.8,
+        "cost": 371385,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5c_clovad",
+        "date": "2026-11-01",
+        "blockId": "block_1",
+        "type": "SP-36",
+        "kgPerHa": 100,
+        "totalKg": 46,
+        "cost": 244425,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5c_eio9t3",
+        "date": "2026-11-01",
+        "blockId": "block_1",
+        "type": "KCl",
+        "kgPerHa": 110,
+        "totalKg": 50.6,
+        "cost": 479025,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5f_xkk1hf",
+        "date": "2027-02-01",
+        "blockId": "block_1",
+        "type": "Urea",
+        "kgPerHa": 180,
+        "totalKg": 82.8,
+        "cost": 371385,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5f_pr76bo",
+        "date": "2027-02-01",
+        "blockId": "block_1",
+        "type": "SP-36",
+        "kgPerHa": 100,
+        "totalKg": 46,
+        "cost": 244425,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5f_vmjc1g",
+        "date": "2027-02-01",
+        "blockId": "block_1",
+        "type": "KCl",
+        "kgPerHa": 110,
+        "totalKg": 50.6,
+        "cost": 479025,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5g_omuvjv",
+        "date": "2027-05-01",
+        "blockId": "block_1",
+        "type": "Urea",
+        "kgPerHa": 180,
+        "totalKg": 82.8,
+        "cost": 371385,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5g_t40suo",
+        "date": "2027-05-01",
+        "blockId": "block_1",
+        "type": "SP-36",
+        "kgPerHa": 100,
+        "totalKg": 46,
+        "cost": 244425,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5g_vthfz6",
+        "date": "2027-05-01",
+        "blockId": "block_1",
+        "type": "KCl",
+        "kgPerHa": 110,
+        "totalKg": 50.6,
+        "cost": 479025,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5h_3mlz3q",
+        "date": "2027-08-01",
+        "blockId": "block_1",
+        "type": "Urea",
+        "kgPerHa": 180,
+        "totalKg": 82.8,
+        "cost": 371385,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5h_aaa81h",
+        "date": "2027-08-01",
+        "blockId": "block_1",
+        "type": "SP-36",
+        "kgPerHa": 100,
+        "totalKg": 46,
+        "cost": 244425,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5h_9ix22i",
+        "date": "2027-08-01",
+        "blockId": "block_1",
+        "type": "KCl",
+        "kgPerHa": 110,
+        "totalKg": 50.6,
+        "cost": 479025,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5i_k5f9gm",
+        "date": "2027-11-01",
+        "blockId": "block_1",
+        "type": "Urea",
+        "kgPerHa": 180,
+        "totalKg": 82.8,
+        "cost": 371385,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5i_mvvlwg",
+        "date": "2027-11-01",
+        "blockId": "block_1",
+        "type": "SP-36",
+        "kgPerHa": 100,
+        "totalKg": 46,
+        "cost": 244425,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5i_njx5rd",
+        "date": "2027-11-01",
+        "blockId": "block_1",
+        "type": "KCl",
+        "kgPerHa": 110,
+        "totalKg": 50.6,
+        "cost": 479025,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5j_q1xls6",
+        "date": "2028-02-01",
+        "blockId": "block_1",
+        "type": "Urea",
+        "kgPerHa": 180,
+        "totalKg": 82.8,
+        "cost": 371385,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5j_orb75b",
+        "date": "2028-02-01",
+        "blockId": "block_1",
+        "type": "SP-36",
+        "kgPerHa": 100,
+        "totalKg": 46,
+        "cost": 244425,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5j_48lngz",
+        "date": "2028-02-01",
+        "blockId": "block_1",
+        "type": "KCl",
+        "kgPerHa": 110,
+        "totalKg": 50.6,
+        "cost": 479025,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5k_vi8vie",
+        "date": "2028-05-01",
+        "blockId": "block_1",
+        "type": "Urea",
+        "kgPerHa": 180,
+        "totalKg": 82.8,
+        "cost": 371385,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5k_zezwwq",
+        "date": "2028-05-01",
+        "blockId": "block_1",
+        "type": "SP-36",
+        "kgPerHa": 100,
+        "totalKg": 46,
+        "cost": 244425,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5k_89ub0i",
+        "date": "2028-05-01",
+        "blockId": "block_1",
+        "type": "KCl",
+        "kgPerHa": 110,
+        "totalKg": 50.6,
+        "cost": 479025,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5l_obe45m",
+        "date": "2028-08-01",
+        "blockId": "block_1",
+        "type": "Urea",
+        "kgPerHa": 180,
+        "totalKg": 82.8,
+        "cost": 371385,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5l_u2ib38",
+        "date": "2028-08-01",
+        "blockId": "block_1",
+        "type": "SP-36",
+        "kgPerHa": 100,
+        "totalKg": 46,
+        "cost": 244425,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5l_d77cj1",
+        "date": "2028-08-01",
+        "blockId": "block_1",
+        "type": "KCl",
+        "kgPerHa": 110,
+        "totalKg": 50.6,
+        "cost": 479025,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5n_xhp3ko",
+        "date": "2028-11-01",
+        "blockId": "block_1",
+        "type": "Urea",
+        "kgPerHa": 180,
+        "totalKg": 82.8,
+        "cost": 371385,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5n_o206yq",
+        "date": "2028-11-01",
+        "blockId": "block_1",
+        "type": "SP-36",
+        "kgPerHa": 100,
+        "totalKg": 46,
+        "cost": 244425,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5n_vzmmft",
+        "date": "2028-11-01",
+        "blockId": "block_1",
+        "type": "KCl",
+        "kgPerHa": 110,
+        "totalKg": 50.6,
+        "cost": 479025,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5p_rl3fhh",
+        "date": "2029-02-01",
+        "blockId": "block_1",
+        "type": "Urea",
+        "kgPerHa": 180,
+        "totalKg": 82.8,
+        "cost": 371385,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5p_ya5xfg",
+        "date": "2029-02-01",
+        "blockId": "block_1",
+        "type": "SP-36",
+        "kgPerHa": 100,
+        "totalKg": 46,
+        "cost": 244425,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5p_as2a4r",
+        "date": "2029-02-01",
+        "blockId": "block_1",
+        "type": "KCl",
+        "kgPerHa": 110,
+        "totalKg": 50.6,
+        "cost": 479025,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5w_0qu0ba",
+        "date": "2029-05-01",
+        "blockId": "block_1",
+        "type": "Urea",
+        "kgPerHa": 180,
+        "totalKg": 82.8,
+        "cost": 371385,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5w_nbmp8s",
+        "date": "2029-05-01",
+        "blockId": "block_1",
+        "type": "SP-36",
+        "kgPerHa": 100,
+        "totalKg": 46,
+        "cost": 244425,
+        "efficiency": 0.6516
+      },
+      {
+        "id": "fert_mx0a0o5w_sfrapt",
+        "date": "2029-05-01",
+        "blockId": "block_1",
+        "type": "KCl",
+        "kgPerHa": 110,
+        "totalKg": 50.6,
+        "cost": 479025,
+        "efficiency": 0.6516
+      }
+    ],
+    "pests": [
+      {
+        "id": "pest_mx0a0o5h_tozrfh",
+        "date": "2027-08-01",
+        "blockId": "block_1",
+        "pest": "Tikus",
+        "severity": 0.29067738559097056,
+        "symptoms": "Lubang sarang dan tandan dimakan",
+        "cost": 349406.4313545823,
+        "recovery": 0.37733065360225737,
+        "resolved": true
+      },
+      {
+        "id": "pest_mx0a0o5l_rvyvwf",
+        "date": "2028-07-01",
+        "blockId": "block_1",
+        "pest": "Ulat pemakan daun",
+        "severity": 0.22960319294361398,
+        "symptoms": "Daun robek/berlubang, kotoran ulat",
+        "cost": 312761.9157661684,
+        "recovery": 0.3925992017640965,
+        "resolved": true
+      },
+      {
+        "id": "pest_mx0a0o5u_ykb5k3",
+        "date": "2029-04-01",
+        "blockId": "block_1",
+        "pest": "Busuk pangkal batang",
+        "severity": 0.3781060607230756,
+        "symptoms": "Pangkal batang berubah warna / mengeluarkan cairan",
+        "cost": 401863.6364338454,
+        "recovery": 0.35547348481923113,
+        "resolved": true
+      }
+    ],
+    "maintenances": [],
+    "events": [
+      {
+        "id": "event_mx0a0o5b_97zfcg",
+        "monthIndex": 9,
+        "date": "2026-10-01",
+        "type": "penjualan_tunda",
+        "title": "Pembayaran tertunda",
+        "description": "Pabrik menunda pembayaran penjualan TBS.",
+        "risk": 0.5,
+        "options": [
+          {
+            "id": "a",
+            "label": "Bayar ekspedisi tagihan",
+            "cost": 900000,
+            "effect": "Pembayaran dipercepat"
+          },
+          {
+            "id": "b",
+            "label": "Tunggu pembayaran",
+            "cost": 0,
+            "effect": "Arus kas tertunda"
+          }
+        ],
+        "chosenOptionId": null,
+        "resolved": false
+      },
+      {
+        "id": "event_mx0a0o5e_z2h852",
+        "monthIndex": 11,
+        "date": "2026-12-01",
+        "type": "tenaga_kerja",
+        "title": "Kekurangan tenaga kerja panen",
+        "description": "Pemanen sulit didatangkan pada musim puncak.",
+        "risk": 0.45,
+        "options": [
+          {
+            "id": "a",
+            "label": "Tambah upah lembur",
+            "cost": 1100000,
+            "effect": "Panen tetap terjadwal"
+          },
+          {
+            "id": "b",
+            "label": "Tunda panen seminggu",
+            "cost": 0,
+            "effect": "Buah terlalu matang meningkat"
+          }
+        ],
+        "chosenOptionId": null,
+        "resolved": false
+      },
+      {
+        "id": "event_mx0a0o5g_w4nfjl",
+        "monthIndex": 17,
+        "date": "2027-06-01",
+        "type": "serangan_hama",
+        "title": "Serangan hama meningkat",
+        "description": "Pengamatan lapang melaporkan peningkatan populasi hama.",
+        "risk": 0.6,
+        "options": [
+          {
+            "id": "a",
+            "label": "Lakukan pengendalian terpadu",
+            "cost": 1900000,
+            "effect": "Serangan segera ditangani"
+          },
+          {
+            "id": "b",
+            "label": "Pantau dulu satu bulan",
+            "cost": 0,
+            "effect": "Risiko kerusakan lebih tinggi"
+          }
+        ],
+        "chosenOptionId": null,
+        "resolved": false
+      },
+      {
+        "id": "event_mx0a0o5j_d4d2pu",
+        "monthIndex": 24,
+        "date": "2028-01-01",
+        "type": "harga_turun",
+        "title": "Harga TBS turun",
+        "description": "Pabrik mengumumkan penurunan harga beli TBS bulan ini.",
+        "risk": 0.6,
+        "options": [
+          {
+            "id": "a",
+            "label": "Terima harga dan jual semua",
+            "cost": 0,
+            "effect": "Harga turun ~14% bulan ini"
+          },
+          {
+            "id": "b",
+            "label": "Cari pembeli alternatif",
+            "cost": 1250000,
+            "effect": "Harga turun hanya ~6%"
+          },
+          {
+            "id": "c",
+            "label": "Tahan stok sampai harga membaik",
+            "cost": 600000,
+            "effect": "Biaya penyimpanan, harga dipertahankan"
+          }
+        ],
+        "chosenOptionId": null,
+        "resolved": false
+      },
+      {
+        "id": "event_mx0a0o5k_govll7",
+        "monthIndex": 27,
+        "date": "2028-04-01",
+        "type": "kekeringan",
+        "title": "Kekeringan berkepanjangan",
+        "description": "Curah hujan bulan ini jauh di bawah normal.",
+        "risk": 0.7,
+        "options": [
+          {
+            "id": "a",
+            "label": "Aktivasi pengairan suplemen",
+            "cost": 2250000,
+            "effect": "Cekaman air berkurang"
+          },
+          {
+            "id": "b",
+            "label": "Biarkan tanaman beradaptasi",
+            "cost": 0,
+            "effect": "Produksi bulan depan lebih rendah"
+          }
+        ],
+        "chosenOptionId": null,
+        "resolved": false
+      }
+    ],
+    "replantings": [],
+    "history": [
+      {
+        "monthIndex": 7,
+        "date": "2026-08-01",
+        "rainfallMm": 117.5,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 1143443,
+        "profit": -1143443,
+        "cash": 487659607,
+        "pricePerKg": 1829,
+        "healthyPct": 98,
+        "productivePalms": 0,
+        "ageMonths": 1
+      },
+      {
+        "monthIndex": 8,
+        "date": "2026-09-01",
+        "rainfallMm": 154,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 48767,
+        "profit": -48767,
+        "cash": 487610840,
+        "pricePerKg": 1914,
+        "healthyPct": 98,
+        "productivePalms": 0,
+        "ageMonths": 2
+      },
+      {
+        "monthIndex": 9,
+        "date": "2026-10-01",
+        "rainfallMm": 127.6,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 48925,
+        "profit": -48925,
+        "cash": 487561915,
+        "pricePerKg": 1844,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 3
+      },
+      {
+        "monthIndex": 10,
+        "date": "2026-11-01",
+        "rainfallMm": 164.6,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 1143918,
+        "profit": -1143918,
+        "cash": 486417997,
+        "pricePerKg": 1826,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 4
+      },
+      {
+        "monthIndex": 11,
+        "date": "2026-12-01",
+        "rainfallMm": 222.2,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 49242,
+        "profit": -49242,
+        "cash": 486368755,
+        "pricePerKg": 1844,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 5
+      },
+      {
+        "monthIndex": 12,
+        "date": "2027-01-01",
+        "rainfallMm": 207,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 49400,
+        "profit": -49400,
+        "cash": 486319355,
+        "pricePerKg": 1638,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 6
+      },
+      {
+        "monthIndex": 13,
+        "date": "2027-02-01",
+        "rainfallMm": 186.3,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 1144393,
+        "profit": -1144393,
+        "cash": 485174962,
+        "pricePerKg": 1783,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 7
+      },
+      {
+        "monthIndex": 14,
+        "date": "2027-03-01",
+        "rainfallMm": 188.3,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 49717,
+        "profit": -49717,
+        "cash": 485125245,
+        "pricePerKg": 1731,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 8
+      },
+      {
+        "monthIndex": 15,
+        "date": "2027-04-01",
+        "rainfallMm": 213.7,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 49875,
+        "profit": -49875,
+        "cash": 485075370,
+        "pricePerKg": 1611,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 9
+      },
+      {
+        "monthIndex": 16,
+        "date": "2027-05-01",
+        "rainfallMm": 188.8,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 1144868,
+        "profit": -1144868,
+        "cash": 483930502,
+        "pricePerKg": 1706,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 10
+      },
+      {
+        "monthIndex": 17,
+        "date": "2027-06-01",
+        "rainfallMm": 162.3,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 50192,
+        "profit": -50192,
+        "cash": 483880310,
+        "pricePerKg": 1799,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 11
+      },
+      {
+        "monthIndex": 18,
+        "date": "2027-07-01",
+        "rainfallMm": 126.2,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 50350,
+        "profit": -50350,
+        "cash": 483829960,
+        "pricePerKg": 1889,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 12
+      },
+      {
+        "monthIndex": 19,
+        "date": "2027-08-01",
+        "rainfallMm": 93.9,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 1424868,
+        "profit": -1424868,
+        "cash": 482405092,
+        "pricePerKg": 1904,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 13
+      },
+      {
+        "monthIndex": 20,
+        "date": "2027-09-01",
+        "rainfallMm": 136.7,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 50667,
+        "profit": -50667,
+        "cash": 482354425,
+        "pricePerKg": 1823,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 14
+      },
+      {
+        "monthIndex": 21,
+        "date": "2027-10-01",
+        "rainfallMm": 171.1,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 50825,
+        "profit": -50825,
+        "cash": 482303600,
+        "pricePerKg": 1888,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 15
+      },
+      {
+        "monthIndex": 22,
+        "date": "2027-11-01",
+        "rainfallMm": 229.2,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 1145818,
+        "profit": -1145818,
+        "cash": 481157782,
+        "pricePerKg": 2012,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 16
+      },
+      {
+        "monthIndex": 23,
+        "date": "2027-12-01",
+        "rainfallMm": 262.6,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 51142,
+        "profit": -51142,
+        "cash": 481106640,
+        "pricePerKg": 1883,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 17
+      },
+      {
+        "monthIndex": 24,
+        "date": "2028-01-01",
+        "rainfallMm": 190.7,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 51300,
+        "profit": -51300,
+        "cash": 481055340,
+        "pricePerKg": 2028,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 18
+      },
+      {
+        "monthIndex": 25,
+        "date": "2028-02-01",
+        "rainfallMm": 255.9,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 1146293,
+        "profit": -1146293,
+        "cash": 479909047,
+        "pricePerKg": 1778,
+        "healthyPct": 97,
+        "productivePalms": 0,
+        "ageMonths": 19
+      },
+      {
+        "monthIndex": 26,
+        "date": "2028-03-01",
+        "rainfallMm": 220.1,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 51617,
+        "profit": -51617,
+        "cash": 479857430,
+        "pricePerKg": 1942,
+        "healthyPct": 95,
+        "productivePalms": 0,
+        "ageMonths": 20
+      },
+      {
+        "monthIndex": 27,
+        "date": "2028-04-01",
+        "rainfallMm": 220.5,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 51775,
+        "profit": -51775,
+        "cash": 479805655,
+        "pricePerKg": 1818,
+        "healthyPct": 95,
+        "productivePalms": 0,
+        "ageMonths": 21
+      },
+      {
+        "monthIndex": 28,
+        "date": "2028-05-01",
+        "rainfallMm": 166.9,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 1146768,
+        "profit": -1146768,
+        "cash": 478658887,
+        "pricePerKg": 1705,
+        "healthyPct": 95,
+        "productivePalms": 0,
+        "ageMonths": 22
+      },
+      {
+        "monthIndex": 29,
+        "date": "2028-06-01",
+        "rainfallMm": 153.3,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 52092,
+        "profit": -52092,
+        "cash": 478606795,
+        "pricePerKg": 1670,
+        "healthyPct": 95,
+        "productivePalms": 0,
+        "ageMonths": 23
+      },
+      {
+        "monthIndex": 30,
+        "date": "2028-07-01",
+        "rainfallMm": 114.5,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 302460,
+        "profit": -302460,
+        "cash": 478304335,
+        "pricePerKg": 1729,
+        "healthyPct": 95,
+        "productivePalms": 0,
+        "ageMonths": 24
+      },
+      {
+        "monthIndex": 31,
+        "date": "2028-08-01",
+        "rainfallMm": 120.2,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 1147243,
+        "profit": -1147243,
+        "cash": 477157092,
+        "pricePerKg": 1740,
+        "healthyPct": 95,
+        "productivePalms": 0,
+        "ageMonths": 25
+      },
+      {
+        "monthIndex": 32,
+        "date": "2028-09-01",
+        "rainfallMm": 130.6,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 52567,
+        "profit": -52567,
+        "cash": 477104525,
+        "pricePerKg": 1766,
+        "healthyPct": 92,
+        "productivePalms": 0,
+        "ageMonths": 26
+      },
+      {
+        "monthIndex": 33,
+        "date": "2028-10-01",
+        "rainfallMm": 190.9,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 52725,
+        "profit": -52725,
+        "cash": 477051800,
+        "pricePerKg": 1789,
+        "healthyPct": 92,
+        "productivePalms": 0,
+        "ageMonths": 27
+      },
+      {
+        "monthIndex": 34,
+        "date": "2028-11-01",
+        "rainfallMm": 196.4,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 1147718,
+        "profit": -1147718,
+        "cash": 475904082,
+        "pricePerKg": 1819,
+        "healthyPct": 92,
+        "productivePalms": 0,
+        "ageMonths": 28
+      },
+      {
+        "monthIndex": 35,
+        "date": "2028-12-01",
+        "rainfallMm": 175.6,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 53042,
+        "profit": -53042,
+        "cash": 475851040,
+        "pricePerKg": 1833,
+        "healthyPct": 92,
+        "productivePalms": 0,
+        "ageMonths": 29
+      },
+      {
+        "monthIndex": 36,
+        "date": "2029-01-01",
+        "rainfallMm": 271.7,
+        "productionKg": 0,
+        "bunches": 0,
+        "revenue": 0,
+        "cost": 53200,
+        "profit": -53200,
+        "cash": 475797840,
+        "pricePerKg": 1772,
+        "healthyPct": 92,
+        "productivePalms": 57,
+        "ageMonths": 30
+      },
+      {
+        "monthIndex": 37,
+        "date": "2029-02-01",
+        "rainfallMm": 215.8,
+        "productionKg": 57,
+        "bunches": 4,
+        "revenue": 97185,
+        "cost": 1164370,
+        "profit": -1067185,
+        "cash": 474730655,
+        "pricePerKg": 1847,
+        "healthyPct": 92,
+        "productivePalms": 57,
+        "ageMonths": 31
+      },
+      {
+        "monthIndex": 38,
+        "date": "2029-03-01",
+        "rainfallMm": 195,
+        "productionKg": 89,
+        "bunches": 6,
+        "revenue": 148427,
+        "cost": 72741,
+        "profit": 75686,
+        "cash": 474806341,
+        "pricePerKg": 1807,
+        "healthyPct": 92,
+        "productivePalms": 57,
+        "ageMonths": 32
+      },
+      {
+        "monthIndex": 39,
+        "date": "2029-04-01",
+        "rainfallMm": 153,
+        "productionKg": 106,
+        "bunches": 7,
+        "revenue": 196201,
+        "cost": 395954,
+        "profit": -199753,
+        "cash": 474606588,
+        "pricePerKg": 2017,
+        "healthyPct": 92,
+        "productivePalms": 57,
+        "ageMonths": 33
+      },
+      {
+        "monthIndex": 40,
+        "date": "2029-05-01",
+        "rainfallMm": 168.2,
+        "productionKg": 157,
+        "bunches": 11,
+        "revenue": 258590,
+        "cost": 1174335,
+        "profit": -915745,
+        "cash": 473690843,
+        "pricePerKg": 1788,
+        "healthyPct": 92,
+        "productivePalms": 57,
+        "ageMonths": 34
+      },
+      {
+        "monthIndex": 41,
+        "date": "2029-06-01",
+        "rainfallMm": 160,
+        "productionKg": 162,
+        "bunches": 11,
+        "revenue": 284848,
+        "cost": 80105,
+        "profit": 204743,
+        "cash": 473895586,
+        "pricePerKg": 1913,
+        "healthyPct": 92,
+        "productivePalms": 57,
+        "ageMonths": 35
+      },
+      {
+        "monthIndex": 42,
+        "date": "2029-07-01",
+        "rainfallMm": 142.8,
+        "productionKg": 180,
+        "bunches": 12,
+        "revenue": 348443,
+        "cost": 82052,
+        "profit": 266391,
+        "cash": 474161977,
+        "pricePerKg": 2096,
+        "healthyPct": 90,
+        "productivePalms": 56,
+        "ageMonths": 36
+      }
+    ],
+    "achievements": [
+      {
+        "id": "petani_pemula",
+        "unlockedOn": "2026-08-01"
+      },
+      {
+        "id": "kebun_pertama",
+        "unlockedOn": "2026-08-01"
+      },
+      {
+        "id": "panen_perdana",
+        "unlockedOn": "2029-02-01"
+      }
+    ],
+    "settings": {
+      "mode": "realistis",
+      "seedPrice": 18500,
+      "fertilizerPrices": {
+        "Urea": 4200,
+        "ZA": 3800,
+        "SP-36": 4800,
+        "TSP": 5500,
+        "KCl": 9000,
+        "Kieserite": 8200,
+        "Dolomit": 1800,
+        "Borat": 14000,
+        "Pupuk organik": 900
+      },
+      "fertilizerDoses": {
+        "Urea": 180,
+        "ZA": 120,
+        "SP-36": 100,
+        "TSP": 80,
+        "KCl": 110,
+        "Kieserite": 45,
+        "Dolomit": 250,
+        "Borat": 6,
+        "Pupuk organik": 2000
+      },
+      "tbsPrice": 1750,
+      "priceMode": "dinamis",
+      "manualPrice": 1750,
+      "laborWage": 135000,
+      "transportCostPerKm": 2500,
+      "maintenanceCost": 95000,
+      "rainfallFactor": 1,
+      "productivityFactor": 1,
+      "mortalityRate": 0.012,
+      "pestPressure": 0.35,
+      "harvestLossRate": 0.035,
+      "inflation": 0.04,
+      "interestRate": 0.11,
+      "fertilizerEfficiency": 0.72,
+      "diseaseSpread": 0.5,
+      "replantCostPerHa": 42000000,
+      "landPreparationCostPerHa": 18500000,
+      "nurseryCostPerSeed": 9500,
+      "harvestMethod": "borongan",
+      "harvestLaborPerHa": 2.5,
+      "buyer": "pabrik",
+      "autoSell": true,
+      "autoFertilize": true,
+      "autoPestControl": true,
+      "showGuide": false,
+      "eventFrequency": 0.22,
+      "loanTermMonths": 60
+    },
+    "stockKg": 0,
+    "cash": 474161977,
+    "marketShock": 1,
+    "acknowledgedSuitability": false,
+    "generation": 1,
+    "stats": {
+      "totalHarvestKg": 750.9988639518697,
+      "totalRevenue": 1333694,
+      "totalCost": 27171717,
+      "totalInvestment": 11196950,
+      "bunches": 50.54998720307985,
+      "deadPalms": 6
+    },
+    "logs": [
+      {
+        "date": "2029-07-01",
+        "text": "Bulan 2029-07: 0.18 t TBS, pendapatan 348.443, kas 474.161.977.",
+        "kind": "info"
+      },
+      {
+        "date": "2029-07-01",
+        "text": "Penjualan 180 kg @ 1970. Pendapatan bersih 347.812.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-06-01",
+        "text": "Bulan 2029-06: 0.16 t TBS, pendapatan 284.848, kas 473.895.586.",
+        "kind": "info"
+      },
+      {
+        "date": "2029-06-01",
+        "text": "Penjualan 162 kg @ 1798. Pendapatan bersih 284.218.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-05-01",
+        "text": "Bulan 2029-05: 0.16 t TBS, pendapatan 258.590, kas 473.690.843.",
+        "kind": "info"
+      },
+      {
+        "date": "2029-05-01",
+        "text": "Penjualan 157 kg @ 1681. Pendapatan bersih 257.960.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-05-01",
+        "text": "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-05-01",
+        "text": "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-05-01",
+        "text": "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-04-01",
+        "text": "Bulan 2029-04: 0.11 t TBS, pendapatan 196.201, kas 474.606.588.",
+        "kind": "info"
+      },
+      {
+        "date": "2029-04-01",
+        "text": "Penjualan 106 kg @ 1896. Pendapatan bersih 195.572.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-04-01",
+        "text": "Pengendalian Busuk pangkal batang selesai. Pemulihan bertahap, bukan sembuh instan.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-04-01",
+        "text": "Serangan Busuk pangkal batang terdeteksi di Blok 1, tingkat 38%.",
+        "kind": "warn"
+      },
+      {
+        "date": "2029-03-01",
+        "text": "Bulan 2029-03: 0.09 t TBS, pendapatan 148.427, kas 474.806.341.",
+        "kind": "info"
+      },
+      {
+        "date": "2029-03-01",
+        "text": "Penjualan 89 kg @ 1699. Pendapatan bersih 147.799.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-02-01",
+        "text": "Bulan 2029-02: 0.06 t TBS, pendapatan 97.185, kas 474.730.655.",
+        "kind": "info"
+      },
+      {
+        "date": "2029-02-01",
+        "text": "🏆 Pencapaian terbuka: Panen Perdana",
+        "kind": "good"
+      },
+      {
+        "date": "2029-02-01",
+        "text": "Penjualan 57 kg @ 1736. Pendapatan bersih 96.558.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-02-01",
+        "text": "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-02-01",
+        "text": "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-02-01",
+        "text": "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+        "kind": "good"
+      },
+      {
+        "date": "2029-01-01",
+        "text": "Bulan 2029-01: 0.00 t TBS, pendapatan 0, kas 475.797.840.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-12-01",
+        "text": "Bulan 2028-12: 0.00 t TBS, pendapatan 0, kas 475.851.040.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-11-01",
+        "text": "Bulan 2028-11: 0.00 t TBS, pendapatan 0, kas 475.904.082.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-11-01",
+        "text": "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-11-01",
+        "text": "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-11-01",
+        "text": "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-10-01",
+        "text": "Bulan 2028-10: 0.00 t TBS, pendapatan 0, kas 477.051.800.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-09-01",
+        "text": "Bulan 2028-09: 0.00 t TBS, pendapatan 0, kas 477.104.525.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-08-01",
+        "text": "Bulan 2028-08: 0.00 t TBS, pendapatan 0, kas 477.157.092.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-08-01",
+        "text": "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-08-01",
+        "text": "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-08-01",
+        "text": "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-07-01",
+        "text": "Bulan 2028-07: 0.00 t TBS, pendapatan 0, kas 478.304.335.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-07-01",
+        "text": "Pengendalian Ulat pemakan daun selesai. Pemulihan bertahap, bukan sembuh instan.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-07-01",
+        "text": "Serangan Ulat pemakan daun terdeteksi di Blok 1, tingkat 23%.",
+        "kind": "warn"
+      },
+      {
+        "date": "2028-06-01",
+        "text": "Bulan 2028-06: 0.00 t TBS, pendapatan 0, kas 478.606.795.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-05-01",
+        "text": "Bulan 2028-05: 0.00 t TBS, pendapatan 0, kas 478.658.887.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-05-01",
+        "text": "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-05-01",
+        "text": "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-05-01",
+        "text": "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-04-01",
+        "text": "Bulan 2028-04: 0.00 t TBS, pendapatan 0, kas 479.805.655.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-04-01",
+        "text": "Event baru: Kekeringan berkepanjangan. Perlu keputusan Anda.",
+        "kind": "event"
+      },
+      {
+        "date": "2028-03-01",
+        "text": "Bulan 2028-03: 0.00 t TBS, pendapatan 0, kas 479.857.430.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-02-01",
+        "text": "Bulan 2028-02: 0.00 t TBS, pendapatan 0, kas 479.909.047.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-02-01",
+        "text": "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-02-01",
+        "text": "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-02-01",
+        "text": "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+        "kind": "good"
+      },
+      {
+        "date": "2028-01-01",
+        "text": "Bulan 2028-01: 0.00 t TBS, pendapatan 0, kas 481.055.340.",
+        "kind": "info"
+      },
+      {
+        "date": "2028-01-01",
+        "text": "Event baru: Harga TBS turun. Perlu keputusan Anda.",
+        "kind": "event"
+      },
+      {
+        "date": "2027-12-01",
+        "text": "Bulan 2027-12: 0.00 t TBS, pendapatan 0, kas 481.106.640.",
+        "kind": "info"
+      },
+      {
+        "date": "2027-11-01",
+        "text": "Bulan 2027-11: 0.00 t TBS, pendapatan 0, kas 481.157.782.",
+        "kind": "info"
+      },
+      {
+        "date": "2027-11-01",
+        "text": "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-11-01",
+        "text": "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-11-01",
+        "text": "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-10-01",
+        "text": "Bulan 2027-10: 0.00 t TBS, pendapatan 0, kas 482.303.600.",
+        "kind": "info"
+      },
+      {
+        "date": "2027-09-01",
+        "text": "Bulan 2027-09: 0.00 t TBS, pendapatan 0, kas 482.354.425.",
+        "kind": "info"
+      },
+      {
+        "date": "2027-08-01",
+        "text": "Bulan 2027-08: 0.00 t TBS, pendapatan 0, kas 482.405.092.",
+        "kind": "info"
+      },
+      {
+        "date": "2027-08-01",
+        "text": "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-08-01",
+        "text": "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-08-01",
+        "text": "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-08-01",
+        "text": "Pengendalian Tikus selesai. Pemulihan bertahap, bukan sembuh instan.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-08-01",
+        "text": "Serangan Tikus terdeteksi di Blok 1, tingkat 29%.",
+        "kind": "warn"
+      },
+      {
+        "date": "2027-07-01",
+        "text": "Bulan 2027-07: 0.00 t TBS, pendapatan 0, kas 483.829.960.",
+        "kind": "info"
+      },
+      {
+        "date": "2027-06-01",
+        "text": "Bulan 2027-06: 0.00 t TBS, pendapatan 0, kas 483.880.310.",
+        "kind": "info"
+      },
+      {
+        "date": "2027-06-01",
+        "text": "Event baru: Serangan hama meningkat. Perlu keputusan Anda.",
+        "kind": "event"
+      },
+      {
+        "date": "2027-05-01",
+        "text": "Bulan 2027-05: 0.00 t TBS, pendapatan 0, kas 483.930.502.",
+        "kind": "info"
+      },
+      {
+        "date": "2027-05-01",
+        "text": "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-05-01",
+        "text": "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-05-01",
+        "text": "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-04-01",
+        "text": "Bulan 2027-04: 0.00 t TBS, pendapatan 0, kas 485.075.370.",
+        "kind": "info"
+      },
+      {
+        "date": "2027-03-01",
+        "text": "Bulan 2027-03: 0.00 t TBS, pendapatan 0, kas 485.125.245.",
+        "kind": "info"
+      },
+      {
+        "date": "2027-02-01",
+        "text": "Bulan 2027-02: 0.00 t TBS, pendapatan 0, kas 485.174.962.",
+        "kind": "info"
+      },
+      {
+        "date": "2027-02-01",
+        "text": "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-02-01",
+        "text": "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-02-01",
+        "text": "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+        "kind": "good"
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Bulan 2027-01: 0.00 t TBS, pendapatan 0, kas 486.319.355.",
+        "kind": "info"
+      },
+      {
+        "date": "2026-12-01",
+        "text": "Bulan 2026-12: 0.00 t TBS, pendapatan 0, kas 486.368.755.",
+        "kind": "info"
+      },
+      {
+        "date": "2026-12-01",
+        "text": "Event baru: Kekurangan tenaga kerja panen. Perlu keputusan Anda.",
+        "kind": "event"
+      },
+      {
+        "date": "2026-11-01",
+        "text": "Bulan 2026-11: 0.00 t TBS, pendapatan 0, kas 486.417.997.",
+        "kind": "info"
+      },
+      {
+        "date": "2026-11-01",
+        "text": "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+        "kind": "good"
+      },
+      {
+        "date": "2026-11-01",
+        "text": "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+        "kind": "good"
+      },
+      {
+        "date": "2026-11-01",
+        "text": "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+        "kind": "good"
+      },
+      {
+        "date": "2026-10-01",
+        "text": "Bulan 2026-10: 0.00 t TBS, pendapatan 0, kas 487.561.915.",
+        "kind": "info"
+      },
+      {
+        "date": "2026-10-01",
+        "text": "Event baru: Pembayaran tertunda. Perlu keputusan Anda.",
+        "kind": "event"
+      },
+      {
+        "date": "2026-09-01",
+        "text": "Bulan 2026-09: 0.00 t TBS, pendapatan 0, kas 487.610.840.",
+        "kind": "info"
+      },
+      {
+        "date": "2026-08-01",
+        "text": "Bulan 2026-08: 0.00 t TBS, pendapatan 0, kas 487.659.607.",
+        "kind": "info"
+      },
+      {
+        "date": "2026-08-01",
+        "text": "🏆 Pencapaian terbuka: Kebun Pertama",
+        "kind": "good"
+      },
+      {
+        "date": "2026-08-01",
+        "text": "🏆 Pencapaian terbuka: Petani Pemula",
+        "kind": "good"
+      },
+      {
+        "date": "2026-08-01",
+        "text": "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+        "kind": "good"
+      },
+      {
+        "date": "2026-08-01",
+        "text": "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+        "kind": "good"
+      },
+      {
+        "date": "2026-08-01",
+        "text": "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+        "kind": "good"
+      },
+      {
+        "date": "2026-07-04",
+        "text": "Penanaman selesai: 62 pohon, populasi 124 pohon/ha.",
+        "kind": "good"
+      },
+      {
+        "date": "2026-07-04",
+        "text": "2 bibit dibeli karena hasil pembibitan belum cukup.",
+        "kind": "warn"
+      },
+      {
+        "date": "2026-07-04",
+        "text": "Pembibitan: seleksi selesai. Sehat 56, perhatian 4, gagal 4, siap tanam 60.",
+        "kind": "info"
+      },
+      {
+        "date": "2026-06-04",
+        "text": "Pembibitan: rawat-main selesai. Sehat 56, perhatian 7, gagal 4, siap tanam 0.",
+        "kind": "info"
+      },
+      {
+        "date": "2026-04-20",
+        "text": "Pembibitan: pindah-main selesai. Sehat 58, perhatian 7, gagal 2, siap tanam 0.",
+        "kind": "info"
+      },
+      {
+        "date": "2026-02-19",
+        "text": "Pembibitan: pupuk-pre selesai. Sehat 60, perhatian 0, gagal 2, siap tanam 0.",
+        "kind": "info"
+      },
+      {
+        "date": "2026-01-29",
+        "text": "Pembibitan: siram selesai. Sehat 61, perhatian 0, gagal 1, siap tanam 0.",
+        "kind": "info"
+      },
+      {
+        "date": "2026-01-15",
+        "text": "Pembibitan: tanam-pre selesai. Sehat 62, perhatian 0, gagal 0, siap tanam 0.",
+        "kind": "info"
+      },
+      {
+        "date": "2026-01-01",
+        "text": "Pembibitan dimulai dengan 66 kecambah.",
+        "kind": "good"
+      },
+      {
+        "date": "2026-01-01",
+        "text": "Persiapan lahan selesai. Biaya 9.250.000.",
+        "kind": "good"
+      },
+      {
+        "date": "2026-01-01",
+        "text": "Kebun Contoh Kebun 0,5 ha dibuat. Luas 0.5 ha, modal 500.000.000.",
+        "kind": "good"
+      }
+    ],
+    "lastSummary": [
+      "Event baru: Serangan hama meningkat. Perlu keputusan Anda.",
+      "Serangan Tikus terdeteksi di Blok 1, tingkat 29%.",
+      "Pengendalian Tikus selesai. Pemulihan bertahap, bukan sembuh instan.",
+      "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+      "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+      "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+      "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+      "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+      "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+      "Event baru: Harga TBS turun. Perlu keputusan Anda.",
+      "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+      "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+      "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+      "Event baru: Kekeringan berkepanjangan. Perlu keputusan Anda.",
+      "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+      "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+      "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+      "Serangan Ulat pemakan daun terdeteksi di Blok 1, tingkat 23%.",
+      "Pengendalian Ulat pemakan daun selesai. Pemulihan bertahap, bukan sembuh instan.",
+      "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+      "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+      "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+      "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+      "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+      "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+      "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+      "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+      "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+      "Penjualan 57 kg @ 1736. Pendapatan bersih 96.558.",
+      "🏆 Pencapaian terbuka: Panen Perdana",
+      "Penjualan 89 kg @ 1699. Pendapatan bersih 147.799.",
+      "Serangan Busuk pangkal batang terdeteksi di Blok 1, tingkat 38%.",
+      "Pengendalian Busuk pangkal batang selesai. Pemulihan bertahap, bukan sembuh instan.",
+      "Penjualan 106 kg @ 1896. Pendapatan bersih 195.572.",
+      "Pemupukan Urea pada Blok 1: 83 kg, biaya 371.385.",
+      "Pemupukan SP-36 pada Blok 1: 46 kg, biaya 244.425.",
+      "Pemupukan KCl pada Blok 1: 51 kg, biaya 479.025.",
+      "Penjualan 157 kg @ 1681. Pendapatan bersih 257.960.",
+      "Penjualan 162 kg @ 1798. Pendapatan bersih 284.218.",
+      "Penjualan 180 kg @ 1970. Pendapatan bersih 347.812."
+    ]
+  }
+}

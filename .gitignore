@@ -1,0 +1,13 @@
+# Dependensi dan artefak build (dibuat ulang dengan npm install / npm run build)
+node_modules/
+dist/
+coverage/
+
+# Flash/editor/temp
+.DS_Store
+Thumbs.db
+*.local
+*.log
+.idea/
+.vscode/
+scripts/.*

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "contoh-baseline",
+    "name": "Contoh – strategi dasar 5 ha",
+    "profile": { "areaHa": 5, "soilTypeId": "podsolik" },
+    "settings": { "autoFertilize": true, "autoPestControl": true, "priceMode": "dinamis" },
+    "months": 120,
+    "replantAtMonths": null
+  },
+  {
+    "id": "contoh-hemat-pupuk",
+    "name": "Contoh – pupuk minimal",
+    "profile": { "areaHa": 5, "soilTypeId": "podsolik" },
+    "settings": { "autoFertilize": false, "autoPestControl": true, "priceMode": "dinamis" },
+    "months": 120,
+    "replantAtMonths": null
+  },
+  {
+    "id": "contoh-replanting-25",
+    "name": "Contoh – peremajaan umur 25 tahun",
+    "profile": { "areaHa": 5, "soilTypeId": "aluvial" },
+    "settings": { "autoFertilize": true, "autoPestControl": true },
+    "months": 324,
+    "replantAtMonths": 300
+  }
+]
