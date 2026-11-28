@@ -54,7 +54,7 @@ export function Pengaturan() {
             </div>
             <div className="mt-4">
               <label className="row tiny"><input type="checkbox" checked={game.settings.showGuide} onChange={(e) => setS('showGuide', e.target.checked)} style={{ width: 16 }} /> Tampilkan panduan dan catatan penjelas</label>
-              <label className="row tiny mt-2"><input type="checkbox" checked={notif} onChange={(e) => togglePref('notifications', e.target.checked, setNotif)} style={{ width: 16 }} /> Tampilkan notifikasi pencapaian</label>
+              <label className="row tiny mt-2"><input type="checkbox" checked={notif} onChange={(e) => togglePref('notifications', e.target.checked, setNotif)} style={{ width: 16 }} /> Tampilkan notifikasi tahap & pencapaian</label>
               <label className="row tiny mt-2"><input type="checkbox" checked={compact} onChange={(e) => togglePref('compact', e.target.checked, setCompact)} style={{ width: 16 }} /> Tampilan ringkas (preferensi lokal)</label>
             </div>
           </Card>

@@ -1,9 +1,21 @@
 import { AREA_OPTIONS } from '../data/climate';
 import { soilById } from '../data/soils';
 import { varietyById } from '../data/varieties';
-import type { GameState } from '../types';
+import type { GameState, Milestone } from '../types';
 
 export interface ValidationResult { ok: boolean; errors: string[]; warnings: string[] }
+
+/**
+ * Migrasi data lama: save yang dibuat sebelum fitur penanda tahap tidak punya
+ * array `milestones`. Tambahkan secara eksplisit agar UI dan engine tidak error.
+ */
+export function normalizeGame<T extends GameState>(g: T): T {
+  if (!g || typeof g !== 'object') return g;
+  if (!Array.isArray((g as GameState & { milestones?: Milestone[] }).milestones)) {
+    (g as GameState & { milestones?: Milestone[] }).milestones = [];
+  }
+  return g;
+}
 
 /** Validasi struktur dan konsistensi data saat memuat/restore permainan. */
 export function validateGame(g: unknown): ValidationResult {

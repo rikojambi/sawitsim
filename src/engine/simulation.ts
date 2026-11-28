@@ -4,11 +4,11 @@ import { DEFAULT_SETTINGS } from '../data/defaults';
 import { soilById } from '../data/soils';
 import { varietyById } from '../data/varieties';
 import type {
-  EstateEvent, EstateProfile, GameState, LandBlock, LedgerCategory, Palm, SimulationSettings, WeatherRecord,
+  EstateEvent, EstateProfile, GameState, LandBlock, LedgerCategory, MilestoneKind, Palm, SimulationSettings, WeatherRecord,
 } from '../types';
 import { fertilizerNeed, calculatePopulation } from './population';
 import {
-  estimateYield, healthLabel, healthStatus, palmHeight, stageForAge,
+  estimateYield, healthLabel, healthStatus, palmHeight, stageForAge, stageLabel,
 } from './growth';
 import { generateWeather, waterFactor } from './weather';
 import { addDays, addMonths, clamp, diffMonths, hashSeed, monthIndexFrom, mulberry32, uid } from './utils';
@@ -38,6 +38,7 @@ function draft(s: GameState): GameState {
     replantings: s.replantings.map((r) => ({ ...r })),
     history: s.history.map((h) => ({ ...h })),
     achievements: s.achievements.map((a) => ({ ...a })),
+    milestones: (s.milestones ?? []).map((m) => ({ ...m })),
     stats: { ...s.stats },
     logs: s.logs.map((l) => ({ ...l })),
     lastSummary: [...s.lastSummary],
@@ -49,6 +50,22 @@ function log(s: GameState, text: string, kind: 'info' | 'warn' | 'good' | 'event
   if (s.logs.length > 300) s.logs.length = 300;
   s.lastSummary.push(text);
   if (s.lastSummary.length > 40) s.lastSummary.shift();
+}
+
+/**
+ * Catat penyelesaian tahap. `key` mencegah notifikasi ganda bila aksi
+ * diulang atau bulan dilewati berkali-kali pada percepatan 100×.
+ */
+function milestone(
+  s: GameState, kind: MilestoneKind, title: string, detail: string,
+  icon = '✅', key = `${kind}:${title}`,
+) {
+  if (!s.milestones) s.milestones = [];
+  if (s.milestones.some((m) => m.key === key)) return;
+  s.milestones.push({
+    id: `ms-${String(s.milestones.length + 1).padStart(4, '0')}`,
+    key, date: s.date, monthIndex: s.monthIndex, kind, title, detail, icon,
+  });
 }
 
 function charge(s: GameState, category: LedgerCategory, account: string, amount: number, description: string, blockId?: string) {
@@ -113,7 +130,7 @@ export function createGame(profile: EstateProfile, settings: SimulationSettings 
   const p = { ...profile };
   const blocks = makeBlocks(p);
   const stamp = nowStamp();
-  return {
+  const s: GameState = {
     version: 1,
     id: uid('game'), createdAt: stamp, updatedAt: stamp,
     profile: p, blocks, palms: [], cycles: [], nursery: null,
@@ -121,13 +138,15 @@ export function createGame(profile: EstateProfile, settings: SimulationSettings 
     rngSeed: seedOverride ?? gameSeed(p),
     phase: 'planning', ledger: [], loans: [], assets: [], weather: [],
     harvests: [], sales: [], fertilizers: [], pests: [], maintenances: [], events: [],
-    replantings: [], history: [], achievements: [], settings: { ...settings },
+    replantings: [], history: [], achievements: [], milestones: [], settings: { ...settings },
     stockKg: 0, cash: p.initialCapital, marketShock: 1, acknowledgedSuitability: false,
     generation: 1,
     stats: { totalHarvestKg: 0, totalRevenue: 0, totalCost: 0, totalInvestment: 0, bunches: 0, deadPalms: 0 },
     logs: [{ date: STARTPOINT(p), text: `Kebun ${p.name} dibuat. Luas ${p.areaHa} ha, modal ${p.initialCapital.toLocaleString('id-ID')}.`, kind: 'good' }],
     lastSummary: [],
   };
+  milestone(s, 'fase', 'Wizard selesai', `Kebun ${p.name} (${p.areaHa} ha) siap dipersiapkan.`, '🌱', 'wizard');
+  return s;
 }
 
 export function prepareLand(state: GameState): GameState {
@@ -138,6 +157,8 @@ export function prepareLand(state: GameState): GameState {
     'Survei, analisis tanah, lubang tanam, tanaman penutup, jalan dan parit');
   s.phase = 'land-prep';
   log(s, `Persiapan lahan selesai. Biaya ${cost.toLocaleString('id-ID')}.`, 'good');
+  milestone(s, 'fase', 'Persiapan lahan selesai',
+    `${s.blocks.length} blok siap, ${s.blocks.filter((b) => b.conservation).length} blok konservasi tidak ditanam.`, '🗺️', 'phase-land-prep');
   s.updatedAt = nowStamp();
   return s;
 }
@@ -146,6 +167,8 @@ export function acknowledgeSuitability(state: GameState): GameState {
   const s = draft(state);
   s.acknowledgedSuitability = true;
   log(s, 'Peringatan kesesuaian lahan telah dibaca dan dipahami.', 'warn');
+  milestone(s, 'fase', 'Peringatan lahan diakui',
+    'Risiko kesesuaian S3/N dan catatan konservasi telah dibaca sebelum penanaman.', '⚠️', 'suitability-ack');
   return s;
 }
 
@@ -163,6 +186,7 @@ export function startNursery(state: GameState, varietyId: string): GameState {
   };
   s.phase = 'nursery';
   log(s, `Pembibitan dimulai dengan ${need} kecambah.`, 'good');
+  milestone(s, 'pembibitan', 'Pre-nursery dimulai', `${need} kecambah diterima dan ditanam pada media.`, '🌱', 'nursery-start');
   s.updatedAt = nowStamp();
   return s;
 }
@@ -219,6 +243,16 @@ export function tendNursery(state: GameState, action: NurseryAction): GameState 
     n.log.push(`Seleksi akhir: ${n.ready} bibit siap tanam, ${n.failed} gagal, ${n.culled} afkir.`);
   }
   log(s, `Pembibitan: ${action} selesai. Sehat ${n.healthy}, perhatian ${n.attention}, gagal ${n.failed}, siap tanam ${n.ready}.`, 'info');
+  const done: Record<NurseryAction, { title: string; detail: string; icon: string }> = {
+    'tanam-pre': { title: 'Penanaman pre-nursery selesai', detail: `${n.preGerminated} kecambah bertumbuh.`, icon: '🌱' },
+    siram: { title: 'Penyiraman pre-nursery selesai', detail: `${n.healthy} bibit sehat, ${n.failed} gagal.`, icon: '💧' },
+    'pupuk-pre': { title: 'Pemupukan pre-nursery selesai', detail: `Hara dasar terpenuhi; ${n.healthy} bibit sehat.`, icon: '🧪' },
+    'pindah-main': { title: 'Fase pre-nursery selesai', detail: `${n.healthy} bibit dipindahkan ke main nursery.`, icon: '🚚' },
+    'rawat-main': { title: 'Perawatan main nursery selesai', detail: `${n.healthy} bibit sehat, ${n.failed} gagal.`, icon: '🌿' },
+    seleksi: { title: 'Seleksi bibit selesai', detail: `${n.ready} bibit siap tanam, ${n.culled} afkir.`, icon: '✅' },
+  };
+  const d = done[action];
+  milestone(s, 'pembibitan', d.title, d.detail, d.icon, `nursery-${action}`);
   s.updatedAt = nowStamp();
   return s;
 }
@@ -265,6 +299,8 @@ export function plantSeedlings(state: GameState): GameState {
   s.phase = 'planted';
   s.nursery = null;
   log(s, `Penanaman selesai: ${palms.length} pohon, populasi ${pop.netPalmsPerHa} pohon/ha.`, 'good');
+  milestone(s, 'fase', 'Penanaman selesai',
+    `${palms.length} pohon generasi ${s.generation} ditanam pada ${s.blocks.length} blok.`, '🌳', `planting-gen-${s.generation}`);
   s.updatedAt = nowStamp();
   return s;
 }
@@ -357,8 +393,11 @@ function runHarvest(s: GameState, b: LandBlock, w: WeatherRecord, climate: Retur
     p.cumulativeKg += individual;
     p.lastHarvestMonth = s.monthIndex;
     tbs += individual;
-    bunches += y.bunches * (0.85 + rnd() * 0.3);
-    weights += y.avgBunchWeightKg * (0.9 + rnd() * 0.2);
+    const palmBunches = y.bunches * (0.85 + rnd() * 0.3);
+    bunches += palmBunches;
+    // Berat rata-rata harus tertimbang oleh jumlah tandan, bukan dijumlahkan
+    // sekali per pohon (if not, 18 kg/tandan bisa tampak sebagai ratusan kg).
+    weights += y.avgBunchWeightKg * palmBunches * (0.9 + rnd() * 0.2);
     ripe += individual * 0.78; raw += individual * 0.12; overripe += individual * 0.1;
   }
   if (tbs <= 0) return s;
@@ -379,6 +418,9 @@ function runHarvest(s: GameState, b: LandBlock, w: WeatherRecord, climate: Retur
   s.stockKg += net;
   s.stats.totalHarvestKg += net;
   s.stats.bunches += bunches;
+  milestone(s, 'panen', 'Panen pertama berhasil',
+    `${Math.round(net).toLocaleString('id-ID')} kg TBS dari Blok ${b.number} masuk stok (metode ${method}).`,
+    '🧺', `harvest-first-gen-${s.generation}`);
   return s;
 }
 
@@ -411,6 +453,9 @@ export function sellTBS(state: GameState, kg: number, buyer?: 'pabrik' | 'pengep
   });
   s.stockKg -= amount;
   log(s, `Penjualan ${Math.round(amount)} kg @ ${Math.round(price)}. Pendapatan bersih ${Math.round(gross - deduction - transport).toLocaleString('id-ID')}.`, 'good');
+  milestone(s, 'keuangan', 'Penjualan pertama berhasil',
+    `${Math.round(amount).toLocaleString('id-ID')} kg ke ${b} @ ${Math.round(price).toLocaleString('id-ID')}/kg.`,
+    '💰', `sale-first-gen-${s.generation}`);
   s.updatedAt = nowStamp();
   return s;
 }
@@ -528,6 +573,9 @@ export function replant(state: GameState, decision: 'replant' | 'tunda' | 'perta
   });
   if (decision !== 'replant') {
     log(s, `Evaluasi replanting: ${decision}. Tidak ada biaya peremajaan.`, 'warn');
+    milestone(s, 'generasi', 'Evaluasi replanting selesai',
+      decision === 'tunda' ? 'Peremajaan ditunda; tanaman lama tetap dipertahankan.' : 'Tanaman lama dipertahankan.',
+      '⏸️', `replant-eval-${s.date}`);
     s.updatedAt = nowStamp();
     return s;
   }
@@ -557,6 +605,8 @@ export function replant(state: GameState, decision: 'replant' | 'tunda' | 'perta
   s.phase = 'planted';
   s.marketShock = 1;
   log(s, `Replanting selesai. Generasi ${s.generation} mulai tahap TBM.`, 'good');
+  milestone(s, 'generasi', `Replanting selesai – generasi ${s.generation}`,
+    `${newPalms.length} pohon baru ditanam dan siklus lama ditutup.`, '♻️', `replant-gen-${s.generation}`);
   s.updatedAt = nowStamp();
   return s;
 }
@@ -585,6 +635,7 @@ export function advanceMonth(state: GameState): GameState {
   // --- Pembaruan tanaman ---
   let healthy = 0, productive = 0;
   const palmsPerHa = s.palms.length / Math.max(0.01, s.profile.areaHa);
+  const stageBefore = s.palms.find((p) => p.healthScore > 0.05)?.stage ?? s.palms[0]?.stage;
   for (const p of s.palms) {
     if (p.healthScore <= 0.05) continue;
     const variety = varietyById(p.varietyId);
@@ -604,6 +655,14 @@ export function advanceMonth(state: GameState): GameState {
     p.stage = stageForAge(age, variety.firstHarvestMonths);
     if (p.healthScore >= 0.72) healthy += 1;
     if (age >= variety.firstHarvestMonths) productive += 1;
+  }
+  const stageAfter = s.palms.find((p) => p.healthScore > 0.05)?.stage ?? s.palms[0]?.stage;
+  if (stageBefore && stageAfter && stageAfter !== stageBefore) {
+    const sample = s.palms.find((p) => p.healthScore > 0.05) ?? s.palms[0];
+    const age = sample ? Math.max(0, diffMonths(sample.plantedOn ?? s.date, s.date)) : 0;
+    milestone(s, 'tanaman', `Tahap ${stageLabel[stageAfter]} tercapai`,
+      `Tanaman generasi ${s.generation} berumur ${age} bulan. Pantau kebutuhan hara dan air.`,
+      stageAfter === 'replanting' ? '♻️' : '🌳', `stage-${stageAfter}-gen-${s.generation}`);
   }
 
   // --- Hama & penyakit ---
@@ -787,6 +846,7 @@ function checkAchievements(s: GameState) {
     if (!s.achievements.find((x) => x.id === a.id) && a.check(ctx)) {
       s.achievements.push({ id: a.id, unlockedOn: s.date });
       log(s, `🏆 Pencapaian terbuka: ${a.name}`, 'good');
+      milestone(s, 'pencapaian', `Pencapaian: ${a.name}`, a.description, a.icon ?? '🏆', `achievement-${a.id}`);
     }
   }
 }

@@ -1,4 +1,4 @@
-import { validateGame } from '../engine/validation';
+import { normalizeGame, validateGame } from '../engine/validation';
 import type { GameState } from '../types';
 import { loadSlot, saveSlot } from './db';
 
@@ -17,6 +17,7 @@ export function parseBackup(text: string): { ok: boolean; game?: GameState; erro
   try {
     const data = JSON.parse(text) as BackupFile;
     if (data.format !== 'palm-estate-simulator') return { ok: false, errors: ['File bukan backup Palm Estate Simulator'] };
+    normalizeGame(data.game);
     const v = validateGame(data.game);
     return { ok: v.ok, game: v.ok ? data.game : undefined, errors: [...v.errors, ...v.warnings] };
   } catch (e) {

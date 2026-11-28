@@ -60,6 +60,17 @@ describe('Simulasi inti & konsistensi', () => {
     expect(v.firstHarvestMonths).toBeGreaterThan(0);
   });
 
+  it('berat tandan rata-rata mengikuti varietas, bukan akibat penjumlahan per pohon', () => {
+    const g = advance(plantedGame(), 40);
+    expect(g.harvests.length).toBeGreaterThan(0);
+    const v = varietyById(DEFAULT_PROFILE.varietyId);
+    const expected = v.production.bunchWeightKg ?? 18;
+    for (const h of g.harvests) {
+      expect(h.avgBunchKg).toBeGreaterThan(expected * 0.7);
+      expect(h.avgBunchKg).toBeLessThan(expected * 1.3);
+    }
+  });
+
   it('panen dan penjualan otomatis muncul setelah umur panen', () => {
     const g = advance(plantedGame({ settings: { autoSell: false } }), 34);
     expect(g.harvests.length).toBeGreaterThan(0);

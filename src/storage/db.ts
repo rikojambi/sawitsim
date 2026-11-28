@@ -1,5 +1,7 @@
 import { openDB, type IDBPDatabase } from 'idb';
 import type { GameState, SaveSlot } from '../types';
+import { uid } from '../engine/utils';
+import { normalizeGame } from '../engine/validation';
 import { DB_TABLES, initialRecords } from './schema';
 
 const DB_NAME = 'palm-estate-simulator';
@@ -87,11 +89,19 @@ export async function readTable<T = unknown>(name: string): Promise<T[]> {
 }
 
 /** IndexedDB menyimpan seluruh progres permainan; aplikasi tetap berjalan offline. */
-export async function saveSlot(game: GameState, name: string, id = game.id): Promise<void> {
+/** ID unik untuk slot manual (autosave memakai ID tetap `autosave`). */
+export const newManualSlotId = () => uid('slot');
+
+/**
+ * Simpan slot baru. ID unik dipakai untuk slot manual agar beberapa titik
+ * pemulihan tidak saling menimpa; hanya autosave yang memakai ID tetap.
+ */
+export async function saveSlot(game: GameState, name: string, id?: string): Promise<void> {
   const d = await db();
-  const record: SaveRecord = { id, name, savedAt: new Date().toISOString(), game };
+  const slotId = id ?? newManualSlotId();
+  const record: SaveRecord = { id: slotId, name, savedAt: new Date().toISOString(), game };
   await d.put('saves', record);
-  await d.put('saveSlots', { ...record, gameId: id });
+  await d.put('saveSlots', { ...record, gameId: slotId });
   // Sinkronisasi tabel dilakukan best-effort: kegagalan tidak boleh
   // membatalkan autosave karena slot lengkap sudah tersimpan.
   try { await syncGameTables(game); } catch { /* tabel modular opsional untuk audit */ }
@@ -101,14 +111,14 @@ export async function listSlots(): Promise<SaveSlot[]> {
   const d = await db();
   const all = (await d.getAll('saves')) as SaveRecord[];
   return all.sort((a, b) => b.savedAt.localeCompare(a.savedAt)).map((r) => ({
-    id: r.id, name: r.name, savedAt: r.savedAt, game: r.game,
+    id: r.id, name: r.name, savedAt: r.savedAt, game: normalizeGame(r.game),
   }));
 }
 
 export async function loadSlot(id: string): Promise<SaveSlot | undefined> {
   const d = await db();
   const r = (await d.get('saves', id)) as SaveRecord | undefined;
-  return r ? { id: r.id, name: r.name, savedAt: r.savedAt, game: r.game } : undefined;
+  return r ? { id: r.id, name: r.name, savedAt: r.savedAt, game: normalizeGame(r.game) } : undefined;
 }
 
 export async function deleteSlot(id: string): Promise<void> {

@@ -31,6 +31,16 @@ export function Dashboard({ go }: { go: (id: string) => void }) {
     label: h.date.slice(2, 7), produksi: h.productionKg / 1000, pendapatan: h.revenue, biaya: h.cost,
   }));
 
+  const milestones = game.milestones ?? [];
+  const recentBy = (prefix: string) => [...milestones].reverse().find((m) => m.key.startsWith(prefix));
+  const steps: { key: string; name: string; icon: string; done: boolean }[] = [
+    { key: 'phase-land-prep', name: 'Persiapan lahan', icon: '🗺️', done: milestones.some((m) => m.key === 'phase-land-prep') },
+    { key: 'nursery-seleksi', name: 'Pembibitan', icon: '🌱', done: milestones.some((m) => m.key === 'nursery-seleksi') },
+    { key: 'planting', name: 'Penanaman', icon: '🌳', done: milestones.some((m) => m.key.startsWith('planting-gen')) },
+    { key: 'harvest', name: 'Panen pertama', icon: '🧺', done: milestones.some((m) => m.key.startsWith('harvest-first-gen')) },
+    { key: 'replant', name: 'Replanting', icon: '♻️', done: game.generation > 1 || milestones.some((m) => m.key.startsWith('replant-gen')) },
+  ];
+
   return (
     <div className="stack">
       <PageHeader
@@ -38,6 +48,34 @@ export function Dashboard({ go }: { go: (id: string) => void }) {
         description={`${game.profile.name} · ${game.profile.areaHa} ha · ${game.profile.regency}, ${game.profile.province}`}
         actions={<Badge tone="green">Generasi {game.generation}</Badge>}
       />
+
+      <Card title={<span><CircleCheck size={15} /> Penanda tahap selesai</span>}
+        subtitle="Tahap yang telah dilalui tercatat permanen; notifikasi popup muncul saat tahap baru selesai."
+        actions={<span className="badge green">{milestones.length} penanda</span>}>
+        <div className="stage-track">
+          {steps.map((s) => {
+            const mark = recentBy(s.key);
+            return (
+              <div key={s.key} className={`stage-chip ${s.done ? 'done' : ''}`}>
+                <span className="stage-icon">{s.icon}</span>
+                <div><div className="stage-name">{s.name}</div><div className="stage-date">{s.done ? mark?.date.slice(5) ?? 'selesai' : 'belum'}</div></div>
+              </div>
+            );
+          })}
+        </div>
+        {milestones.length > 0 && (
+          <div className="mt-4">
+            <div className="tiny muted mb-2">Penanda terbaru</div>
+            {[...milestones].slice(-4).reverse().map((m) => (
+              <div key={m.id} className="milestone-row">
+                <span className="ms-icon">{m.icon}</span>
+                <div style={{ flex: 1 }}><strong className="small">{m.title}</strong><div className="tiny muted">{m.detail}</div></div>
+                <span className="ms-date">{m.date.slice(5)}</span>
+              </div>
+            ))}
+          </div>
+        )}
+      </Card>
 
       {pending.length > 0 && (
         <Card title={<span><AlertTriangle size={15} color="#d97706" /> Keputusan diperlukan</span>} subtitle="Setiap pilihan memiliki konsekuensi ekonomi.">

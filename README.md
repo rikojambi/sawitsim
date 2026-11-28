@@ -22,7 +22,8 @@ Simulasi perkebunan kelapa sawit Indonesia yang **berjalan sepenuhnya offline** 
 | Kontrol waktu | Jeda, 1×–100×, loncat bulan, **Lewati ke Panen**—setiap bulan diproses tepat satu kali |
 | Generasi | Replanting dengan perbandingan generasi lama/baru dan animasi peremajaan |
 | Navigasi | 20 halaman dengan sidebar dapat dilipat, pencapaian, ensiklopedia, eksperimen skenario |
-| Penyimpanan | Autosave IndexedDB (24 entitas modular), slot manual, backup/pulihkan JSON, ekspor Excel/PDF/CSV |
+| Penanda tahap | Popup notifikasi + riwayat permanen untuk wizard, persiapan lahan, pembibitan, penanaman, perpindahan fase tanaman, panen, penjualan, pencapaian, dan replanting; dapat dimatikan di Pengaturan |
+| Penyimpanan | Autosave IndexedDB (24 entitas modular), beberapa slot manual, backup/pulihkan JSON, ekspor Excel/PDF/CSV |
 | PWA | Manifest, ikon, service worker Workbox; offline setelah kunjungan pertama |
 
 ---
@@ -59,7 +60,7 @@ Host `dist/` pada layanan HTTPS statis, buka dengan Chrome, lalu pilih **Menu �
 
 ```bat
 npx tsc --noEmit     :: pemeriksaan tipe
-npm test             :: 6 berkas, 74 pengujian
+npm test             :: 8 berkas, 83 pengujian
 npm run build        :: build produksi + PWA
 ```
 
@@ -68,8 +69,12 @@ npm run build        :: build produksi + PWA
 - **22 pemeriksaan alur permainan** (`src/tests/gameplay.test.ts`) — daftar dan pemetaannya ada di [`docs/22-PEMERIKSAAN.md`](docs/22-PEMERIKSAAN.md).
 - Unit test populasi & jarak tanam, kesesuaian lahan, pertumbuhan/produksi, finansial (NPV/IRR/payback/BEP).
 - Test determinisme, akselerasi 100×, **tanpa transaksi dobel/terlewat**, rekonsiliasi kas–ledger, pinjaman, event, OPT, replanting, dan backup.
+- Test penanda tahap (popup/riwayat, tanpa duplikat saat aksi diulang) dan ID unik slot manual.
 
-Hasil terakhir: **6 berkas uji, 74 test lulus**.
+Hasil terakhir: **8 berkas uji, 83 test lulus**.
+
+### Catatan beta test (UI)
+Alur berikut sudah dijalankan di browser: wizard → persiapan lahan → 6 tahap pembibitan → penanaman → pemupukan → akselerasi/loncat ke panen → keputusan kejadian → panen manual → penjualan → pinjaman & pelunasan → loncat 23 tahun → replanting generasi 2 → slot manual ganda → backup JSON & pulihkan → ekspor Excel/PDF/CSV. Tidak ada error console. Perbaikan yang ditemukan saat beta: berat tandan rata-rata kini tertimbang per tandan, tombol loncat memakai bahasa Indonesia konsisten, format kg di buku besar penjualan, dan slot manual tidak lagi saling menimpa.
 
 ---
 

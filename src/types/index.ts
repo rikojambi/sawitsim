@@ -358,6 +358,20 @@ export interface SimulationSettings {
   loanTermMonths: number;
 }
 
+export type MilestoneKind = 'fase' | 'pembibitan' | 'tanaman' | 'panen' | 'pencapaian' | 'generasi' | 'keuangan';
+
+/** Penanda tahap yang selesai; dipakai untuk popup toast dan riwayat permanen. */
+export interface Milestone {
+  id: string;
+  key: string;
+  date: ISODate;
+  monthIndex: number;
+  kind: MilestoneKind;
+  title: string;
+  detail: string;
+  icon: string;
+}
+
 export interface SaveSlot {
   id: string;
   name: string;
@@ -393,6 +407,7 @@ export interface GameState {
   replantings: ReplantingRecord[];
   history: MonthlyRecord[];
   achievements: AchievementState[];
+  milestones: Milestone[];
   settings: SimulationSettings;
   stockKg: number;
   cash: number;

@@ -84,7 +84,7 @@ export function Penjualan() {
           columns={[
             { key: 'd', label: 'Tanggal', render: (r) => r.date },
             { key: 'b', label: 'Pembeli', render: (r) => r.buyer },
-            { key: 'kg', label: 'Kg', render: (r) => r.kg },
+            { key: 'kg', label: 'Kg', render: (r) => r.kg.toLocaleString('id-ID', { maximumFractionDigits: 2 }) },
             { key: 'g', label: 'Kotor', render: (r) => rupiah(r.gross) },
             { key: 'p', label: 'Potongan', render: (r) => rupiah(r.deduction) },
             { key: 't', label: 'Angkut', render: (r) => rupiah(r.transport) },

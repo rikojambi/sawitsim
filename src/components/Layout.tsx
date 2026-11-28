@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import {
-  Activity, BarChart3, BookOpen, CalendarDays, CloudSun, Coins, Droplets, FlaskConical,
+  Activity, BarChart3, Bell, BookOpen, CalendarDays, CloudSun, Coins, Droplets, FlaskConical,
   HandCoins, LayoutDashboard, Leaf, Map, Menu, Pause, Play, Recycle, Save, Scissors,
   Settings, ShieldAlert, Sprout, Store, Trees, Users, Wallet, X,
 } from 'lucide-react';
@@ -60,7 +60,7 @@ export function Sidebar({ active, onChange, collapsed, onToggle }: {
   );
 }
 
-export function Topbar({ pageTitle, onSave }: { pageTitle: string; onSave: () => void }) {
+export function Topbar({ pageTitle, onSave, onMilestones }: { pageTitle: string; onSave: () => void; onMilestones: () => void }) {
   const { game, playing, togglePlay, speed, setSpeed, stepDays, skipHarvest, lastSummary } = useGame();
   const [showSkip, setShowSkip] = useState(false);
   const speeds: Speed[] = [1, 2, 5, 10, 30, 100];
@@ -72,6 +72,9 @@ export function Topbar({ pageTitle, onSave }: { pageTitle: string; onSave: () =>
       <div className="title">{pageTitle}</div>
       <div className="spacer" />
       {pending > 0 && <span className="badge red pulse">{pending} keputusan</span>}
+      <button className="btn sm" title="Lihat penanda tahap yang selesai" onClick={onMilestones}>
+        <Bell size={13} /> Tahap <span className="badge green">{game.milestones?.length ?? 0}</span>
+      </button>
       {lastSummary.length > 0 && <span className="tiny muted" style={{ maxWidth: 260, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }} title={lastSummary.join(' · ')}>{lastSummary[lastSummary.length - 1]}</span>}
       <div className="date-chip"><CalendarDays size={12} style={{ verticalAlign: -2, marginRight: 5 }} />{fullDate(game.date)}</div>
       <div className="cash-chip"><Coins size={12} style={{ verticalAlign: -2, marginRight: 5 }} />{compactRupiah(game.cash)}</div>
@@ -86,7 +89,7 @@ export function Topbar({ pageTitle, onSave }: { pageTitle: string; onSave: () =>
             {[['1 hari', 1], ['7 hari', 7], ['1 bulan', 30], ['3 bulan', 90], ['6 bulan', 180], ['1 tahun', 365]].map(([label, days]) => (
               <button key={label as string} className="nav-item" style={{ color: '#334155' }} onClick={() => { stepDays(days as number); setShowSkip(false); }}>{label}</button>
             ))}
-            <button className="nav-item" style={{ color: '#15803d' }} onClick={() => { skipHarvest(); setShowSkip(false); }}>Sampai panen next</button>
+            <button className="nav-item" style={{ color: '#15803d' }} onClick={() => { skipHarvest(); setShowSkip(false); }}>Sampai panen berikutnya</button>
           </div>
         )}
       </div>
